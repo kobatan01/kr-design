@@ -6,10 +6,11 @@
 
 | 場所 | 何 |
 |---|---|
-| `plugins/kobadesign/skills/kobadesign/` | kobadesign（画面・操作・動きの「こんなのどう？」を出す相棒）の本体 |
+| `plugins/kr/skills/design/` | /kr:design（旧名 kobadesign。画面・操作・動きの「こんなのどう？」を出す相棒）の本体 |
+| `plugins/kr/skills/<ほか 6 つ>/` | design が中で使うデザイン系スキル（出どころは `plugins/kr/THIRD_PARTY.md`） |
 | `catalog/build.mjs` | 世界の UI 部品の索引を作るスクリプト（Node 20 の標準の機能だけ） |
 | `catalog/data/` | 索引（自動で作る。手で直さない） |
-| `dist/kobadesign.skill` | claude.ai に保存する用の 1 ファイル（自動で作る） |
+| `dist/kr-design.skill` | claude.ai に保存する用の 1 ファイル（自動で作る） |
 | `.github/workflows/catalog.yml` | 毎週月曜に索引を作り直す。スキルを直して push したら `.skill` も作り直す |
 
 ## 使えるようにする
@@ -18,7 +19,7 @@
 
 ```
 /plugin marketplace add kobatan01/kr-design
-/plugin install kobadesign@kr-design
+/plugin install kr@kr-design
 ```
 
 - GitHub の SSH の鍵が無い PC では、先に環境変数 `CLAUDE_CODE_PLUGIN_PREFER_HTTPS=1` を入れておく。
@@ -26,7 +27,7 @@
 
 **claude.ai（チャット・クラウドの Claude Code）**
 
-`dist/kobadesign.skill` をダウンロードして、claude.ai の設定のスキルで保存（アップロード）する。スキルの中身を直したときだけ、保存し直す。
+`dist/kr-design.skill` をダウンロードして、claude.ai の設定のスキルで保存（アップロード）する。スキルの中身を直したときだけ、保存し直す。
 
 ## 索引を手で作り直す
 
@@ -34,4 +35,4 @@ GitHub の Actions → 「部品の索引を作り直す」→ Run workflow。�
 
 ## スキルを足すとき
 
-`plugins/<名前>/` を作り、`.claude-plugin/marketplace.json` の `plugins` に 1 行足す。
+`plugins/kr/skills/<名前>/` に足すと `/kr:<名前>` で呼べる。

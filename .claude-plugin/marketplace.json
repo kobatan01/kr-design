@@ -1,12 +1,14 @@
 {
   "name": "kr-design",
   "description": "小林さんの自作スキル置き場（全部のプロジェクトで使う）",
-  "owner": { "name": "kobatan01" },
+  "owner": {
+    "name": "kobatan01"
+  },
   "plugins": [
     {
-      "name": "kobadesign",
-      "source": "./plugins/kobadesign",
-      "description": "画面・操作・動きの案を、世界中の部品の索引から探して「こんなのどう？」と出す相棒"
+      "name": "kr",
+      "source": "./plugins/kr",
+      "description": "/kr:design — 画面・操作・動きの案を、世界中の UI 部品の索引から探して「こんなのどう？」と出す相棒（と、中で使うデザイン系スキル 6 つ）"
     }
   ]
 }

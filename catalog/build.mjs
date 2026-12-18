@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// 世界の部品の索引を作る（kobadesign 用）。
+// 世界の部品の索引を作る（kr-design 用）。
 //
 // 1. shadcn が公開している「部品屋さんの目録」(registries.json) を取ってくる
 // 2. 部品屋さんごとに、部品の一覧 (registry.json) を取ってくる
