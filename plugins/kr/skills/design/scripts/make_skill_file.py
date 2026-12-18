@@ -30,6 +30,10 @@ SKIP_DIRS = {"node_modules", "__pycache__", ".git", "evals"}
 SKIP_FILES = {".DS_Store", "package-lock.json"}
 SKIP_GLOBS = {"*.pyc"}
 ALLOWED_KEYS = {"name", "description", "license", "allowed-tools", "metadata", "compatibility"}
+MAX_FILES = 200  # claude.ai に保存できるスキルは 200 ファイルまで
+# ファイルの数を減らすため、1 つにまとめるフォルダ（スキル名 → フォルダ名）。
+# まとめたファイルの中では「===== reference/xxx.md =====」の見出しで元のファイルを探せる。
+MERGE = {"impeccable": "reference"}
 FIXED_TIME = (2026, 1, 1, 0, 0, 0)  # 中身が同じなら毎回同じファイルにする（自動実行で無駄な保存をしない）
 
 
@@ -97,16 +101,38 @@ def main() -> int:
             sub = SKILLS_DIR / name
             if not (sub / "SKILL.md").exists():
                 raise SystemExit(f"窓口から使うスキル {name} が見つかりません: {sub}")
+            merge_dir = MERGE.get(name)
+            merged = []
             for f in sorted(sub.rglob("*")):
                 rel = f.relative_to(sub)
                 if not f.is_file() or skip(rel):
                     continue
-                arc = "INSTRUCTIONS.md" if rel.as_posix() == "SKILL.md" else rel.as_posix()
-                add(z, f"{OUT_NAME}/subskills/{name}/{arc}", f.read_bytes())
+                if merge_dir and rel.parts[0] == merge_dir and f.suffix == ".md":
+                    merged.append(f"\n\n===== {rel.as_posix()} =====\n\n" + f.read_text(encoding="utf-8"))
+                    continue
+                data = f.read_bytes()
+                arc = rel.as_posix()
+                if arc == "SKILL.md":
+                    arc = "INSTRUCTIONS.md"
+                    if merge_dir:
+                        note = (f"> （kr-design の中の写し）`{merge_dir}/` の .md は、ファイルの数を減らすため "
+                                f"`{merge_dir}-all.md` 1 つにまとめてある。`{merge_dir}/xxx.md` を読むときは、"
+                                f"`{merge_dir}-all.md` の中の「===== {merge_dir}/xxx.md =====」の節を grep して読む。\n\n")
+                        text = data.decode("utf-8")
+                        m = re.match(r"^---\n.*?\n---\n", text, re.S)
+                        cut = m.end() if m else 0
+                        data = (text[:cut] + "\n" + note + text[cut:]).encode("utf-8")
+                add(z, f"{OUT_NAME}/subskills/{name}/{arc}", data)
+                count += 1
+            if merged:
+                add(z, f"{OUT_NAME}/subskills/{name}/{merge_dir}-all.md", "".join(merged).lstrip().encode("utf-8"))
                 count += 1
     with zipfile.ZipFile(target) as z:
         if sum(1 for n in z.namelist() if n.endswith("/SKILL.md") or n == "SKILL.md") != 1:
             raise SystemExit("SKILL.md が 2 つ以上入ってしまいました")
+    if count > MAX_FILES:
+        target.unlink()
+        raise SystemExit(f"ファイルが {count} 個あります。claude.ai に保存できるのは {MAX_FILES} 個までです。MERGE を足してください")
     size = target.stat().st_size
     print(f"できました: {target}（{count} ファイル、{size / 1024 / 1024:.1f} MB）")
     return 0
