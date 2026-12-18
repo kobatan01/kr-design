@@ -4259,10 +4259,10 @@ ns	name	type	title	description	deps	health	rank
 @react-bits	LaserFlow-JS-TW	component	LaserFlow	A beam of light that splashes onto your content and pours over its corners.		99	99.0
 @react-bits	LaserFlow-TS-CSS	component	LaserFlow	A beam of light that splashes onto your content and pours over its corners.		99	99.0
 @react-bits	LaserFlow-TS-TW	component	LaserFlow	A beam of light that splashes onto your content and pours over its corners.		99	99.0
-@react-bits	Antigravity-JS-CSS	component	Antigravity	A field of particles that lifts into a glowing ring around the cursor and bursts outward on click.		99	99.0
-@react-bits	Antigravity-JS-TW	component	Antigravity	A field of particles that lifts into a glowing ring around the cursor and bursts outward on click.		99	99.0
-@react-bits	Antigravity-TS-CSS	component	Antigravity	A field of particles that lifts into a glowing ring around the cursor and bursts outward on click.		99	99.0
-@react-bits	Antigravity-TS-TW	component	Antigravity	A field of particles that lifts into a glowing ring around the cursor and bursts outward on click.		99	99.0
+@react-bits	Antigravity-JS-CSS	component	Antigravity	Colorful dashes follow your cursor. Click to send a ripple. Inspired by Google Antigravity.		99	99.0
+@react-bits	Antigravity-JS-TW	component	Antigravity	Colorful dashes follow your cursor. Click to send a ripple. Inspired by Google Antigravity.		99	99.0
+@react-bits	Antigravity-TS-CSS	component	Antigravity	Colorful dashes follow your cursor. Click to send a ripple. Inspired by Google Antigravity.		99	99.0
+@react-bits	Antigravity-TS-TW	component	Antigravity	Colorful dashes follow your cursor. Click to send a ripple. Inspired by Google Antigravity.		99	99.0
 @react-bits	OrbitImages-JS-CSS	component	OrbitImages	SVG Path customizable orbiting images effect		99	99.0
 @react-bits	OrbitImages-JS-TW	component	OrbitImages	SVG Path customizable orbiting images effect		99	99.0
 @react-bits	OrbitImages-TS-CSS	component	OrbitImages	SVG Path customizable orbiting images effect		99	99.0
