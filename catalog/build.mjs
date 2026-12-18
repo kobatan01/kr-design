@@ -115,27 +115,49 @@ async function main() {
     return r;
   });
 
-  const regRows = [["ns", "status", "health", "rank", "items", "homepage", "description"].join("\t")];
-  const compRows = [["ns", "name", "type", "title", "description", "deps", "health", "install"].join("\t")];
+  // 部品でないもの・数が多すぎて検索の邪魔になるものは、索引に 1 行ずつ入れない
+  //  - 他の部品屋さんの写し（@registrydirectory）
+  //  - 見本・ファイル・フォント・土台（example / file / font / base / style / theme / lib）
+  //  - アイコン・ロゴ・旗の集まり（部品屋さんごとの件数だけを icons.tsv に残す）
+  const MIRRORS = new Set(["@registrydirectory"]);
+  const SKIP_TYPES = new Set(["example", "file", "font", "base", "style", "theme", "lib"]);
+  const isIconPack = (reg, n) =>
+    n > 300 &&
+    /(icons|logos|emoji|flags)\b/i.test(reg.description ?? "") &&
+    !/\bcomponents\b|blocks|sections|templates|charts|primitives/i.test(reg.description ?? "");
+  const isIconItem = (it) =>
+    /(^|[-_/ ])(icons?|logos?|flags?|emojis?)([-_/ ]|$)/i.test(it.name) ||
+    /^\S+, the (stroke|two-tone|duotone|fill|solid|outline)/i.test(it.description ?? "");
+
+  const regRows = [["ns", "status", "health", "rank", "items", "homepage", "description", "url"].join("\t")];
+  const compRows = [["ns", "name", "type", "title", "description", "deps", "health", "rank"].join("\t")];
+  const iconRows = [["ns", "icons", "description"].join("\t")];
   let okRegs = 0;
   regs.forEach((reg, k) => {
     const { items } = fetched[k];
     if (items.length) okRegs++;
     const health = reg.health?.score != null ? Math.round(reg.health.score) : "";
+    const rank = reg.ranking?.score != null ? reg.ranking.score.toFixed(1) : "";
     regRows.push(
-      [reg.name, reg.health?.status ?? "", health, reg.ranking?.score != null ? Math.round(reg.ranking.score) : "", items.length || reg.ranking?.itemCount || "", reg.homepage ?? "", clean(reg.description, 200)]
+      [reg.name, reg.health?.status ?? "", health, rank, items.length || reg.ranking?.itemCount || "", reg.homepage ?? "", clean(reg.description, 200), reg.url ?? ""]
         .map((v) => clean(v, 300))
         .join("\t"),
     );
+    if (MIRRORS.has(reg.name)) return;
+    const pack = isIconPack(reg, items.length);
+    let icons = 0;
     for (const it of items) {
       if (!it?.name) continue;
       const type = String(it.type ?? "").replace(/^registry:/, "");
-      if (["style", "theme", "lib"].includes(type)) continue; // 部品でないものは入れない
-      const deps = [...(it.dependencies ?? []), ...(it.registryDependencies ?? [])].slice(0, 8).join(",");
-      compRows.push(
-        [reg.name, it.name, type, clean(it.title, 80), clean(it.description, 180), clean(deps, 160), health, `npx shadcn@latest add ${reg.name}/${it.name}`].join("\t"),
-      );
+      if (SKIP_TYPES.has(type)) continue;
+      if (pack || isIconItem(it)) {
+        icons++;
+        continue;
+      }
+      const deps = [...(it.dependencies ?? []), ...(it.registryDependencies ?? [])].slice(0, 6).join(",");
+      compRows.push([reg.name, it.name, type, clean(it.title, 60), clean(it.description, 140), clean(deps, 100), health, rank].join("\t"));
     }
+    if (icons) iconRows.push([reg.name, icons, clean(reg.description, 160)].join("\t"));
   });
 
   // 3. 21st.dev の目次（Markdown のリンクを 1 行ずつ）
@@ -152,11 +174,13 @@ async function main() {
   await writeFile(join(OUT, "registries.tsv"), regRows.join("\n") + "\n");
   await writeFile(join(OUT, "components.tsv"), compRows.join("\n") + "\n");
   await writeFile(join(OUT, "21st.tsv"), extraRows.join("\n") + "\n");
+  await writeFile(join(OUT, "icons.tsv"), iconRows.join("\n") + "\n");
   const meta = {
     built_at: started.toISOString(),
     registries: regs.length,
     registries_with_items: okRegs,
     components: compRows.length - 1,
+    icon_items_skipped: iconRows.slice(1).reduce((s, r) => s + Number(r.split("\t")[1]), 0),
     twentyfirst_links: extraRows.length - 1,
     sources: [REGISTRIES_URL, TWENTYFIRST_URL],
   };

@@ -1,6 +1,6 @@
 ---
 name: kobadesign
-description: アプリの画面・操作・動きについて、世界中の UI 部品の索引から探して「こんなのどう？」と案を出す相棒。「こんなアプリを作りたい」「この画面の UI/UX を良くしたい」「ボタンを押したときの反応を良くしたい」「動きを決めたい」「ほかのアプリはどうしてる？」「いい案ある？」「こんな部品ない？」のとき、また画面・部品・操作・アニメーションを新しく作る／直すときに使う。週 1 回作り直す索引（shadcn 形式の部品屋さん全部と 21st.dev）を検索し、候補の中身だけを読んで、似ていない案を複数、入れ方と一緒に出す。派手な動き・3D・エフェクトも候補に入れる。部品やライブラリを選ぶとき（shadcn/ui・Radix UI・Tailwind CSS・Lucide・Motion・Magic UI・Aceternity・Floating UI・cmdk・Sonner・Embla Carousel・dnd kit・Recharts・Storybook・axe-core・Playwright・UI UX Pro Max）、デザインシステムを作るとき、描いた画面の使いやすさを自動で確かめるときにも使う。最後に決めるのは本人。
+description: アプリの画面・操作・動きについて、世界中の UI 部品の索引から探して「こんなのどう？」と案を出す相棒。「こんなアプリを作りたい」「この画面の UI/UX を良くしたい」「ボタンを押したときの反応を良くしたい」「動きを決めたい」「ほかのアプリはどうしてる？」「いい案ある？」「こんな部品ない？」のとき、また画面・部品・操作・アニメーションを新しく作る／直すときに使う。週 1 回作り直す索引（shadcn 形式の部品屋さん約 600 件・部品約 12 万個と 21st.dev）を検索し、候補の中身だけを読んで、似ていない案を複数、入れ方と一緒に出す。派手な動き・3D・エフェクトも候補に入れる。部品やライブラリを選ぶとき（shadcn/ui・Radix UI・Tailwind CSS・Lucide・Motion・Magic UI・Aceternity・Floating UI・cmdk・Sonner・Embla Carousel・dnd kit・Recharts・Storybook・axe-core・Playwright・UI UX Pro Max）、デザインシステムを作るとき、描いた画面の使いやすさを自動で確かめるときにも使う。最後に決めるのは本人。
 ---
 
 # kobadesign —「こんなのどう？」と提案する相棒
@@ -28,33 +28,38 @@ description: アプリの画面・操作・動きについて、世界中の UI 
 
 | ファイル | 中身（タブ区切り・1 行 1 件） |
 |---|---|
-| `components.tsv` | 部品 1 個 1 行: `ns`（部品屋さん）・`name`・`type`（ui / block / component / hook など）・`title`・`description`・`deps`（要る道具）・`health`（入れられるか・壊れていないかの点数 0〜100）・`install`（入れるコマンド） |
-| `registries.tsv` | 部品屋さん 1 件 1 行: 状態・点数・人気・部品の数・ホームページ・説明 |
+| `components.tsv`（約 12 万行・約 20MB） | 部品 1 個 1 行: `ns`（部品屋さん）・`name`・`type`（ui / component / block / hook / page など）・`title`・`description`・`deps`（要る道具）・`health`（入れられるか・壊れていないかの点数 0〜100）・`rank`（部品屋さんの人気の点数） |
+| `registries.tsv`（約 600 行） | 部品屋さん 1 件 1 行: 状態・点数・人気・部品の数・ホームページ・説明・`url`（部品の JSON の置き場。`{name}` を部品名に変える） |
+| `icons.tsv` | アイコン・ロゴ・旗の集まり（数が多すぎるので、部品屋さんごとの件数だけ） |
 | `21st.tsv` | 21st.dev の部品（名前と、AI が読める .md のページ） |
 | `meta.json` | いつ作ったか・件数 |
 
-- もとは shadcn が公開している部品屋さんの目録 `https://ui.shadcn.com/r/registries.json` と、各部品屋さんの `registry.json`、`https://21st.dev/llms.txt`。作り方は、このスキルのリポジトリの `catalog/build.mjs`。
-- **索引は丸ごと読まない（大きい）。** シェルが使えるときは 1 回だけ取ってきて `grep` する:
+- もとは shadcn が公開している部品屋さんの目録 `https://ui.shadcn.com/r/registries.json` と、各部品屋さんの `registry.json`、`https://21st.dev/llms.txt`。作り方は、このスキルのリポジトリの `catalog/build.mjs`。ほかの部品屋さんの写し（@registrydirectory）と、見本・フォントなどは入れていない。
+- 入れるコマンドは `npx shadcn@latest add <ns>/<name>`（例: `npx shadcn@latest add @magicui/number-ticker`）。
+- **索引は丸ごと読まない（大きい）。** シェルが使えるときは 1 回だけ取ってきて検索する:
   ```bash
   B=https://raw.githubusercontent.com/kobatan01/kr-design/main/catalog/data
   mkdir -p /tmp/kobacat && cd /tmp/kobacat
-  [ -f components.tsv ] || curl -fsSLO $B/components.tsv -O $B/registries.tsv -O $B/21st.tsv -O $B/meta.json
-  # 例: 数字が動く部品。英語の言いかえを | でつなぐ。点数（7 列目）の高い順に 40 行まで
-  grep -iE 'number|digit|ticker|counter|odometer' components.tsv | sort -t$'\t' -k7,7nr | head -40
+  [ -f components.tsv ] || curl -fsSLO $B/components.tsv -O $B/registries.tsv -O $B/icons.tsv -O $B/21st.tsv -O $B/meta.json
+  # 例: 数字が動く部品。英語の言いかえを | でつなぐ。名前・題に合うものを先に、説明だけに合うものを後に。
+  # 同じ点なら部品屋さんの人気（8 列目）の高い順。1 つの部品屋さんから 2 個まで、40 行まで
+  awk -F'\t' -v re='number|digit|ticker|counter|odometer' \
+    'NR>1{s=0; if (tolower($2" "$4) ~ re) s=2; else if (tolower($5) ~ re) s=1} s{print s"\t"$0}' components.tsv \
+    | sort -t$'\t' -k1,1nr -k9,9nr | cut -f2- | awk -F'\t' 'n[$1]++<2' | head -40
   ```
-- シェルが使えないときは、WebFetch で `components.tsv` を開き、「○○に合う行だけを点数の高い順に 30 行」と頼む。
+- シェルが使えないとき（WebFetch しかない）は、`components.tsv` は大きすぎて読めない。小さい `registries.tsv` を WebFetch で開いて「○○に強い部品屋さんを 5 件」と頼み、その部品屋さんの `url` の `{name}` を `registry` にした一覧（例: `https://ui.aceternity.com/registry/registry.json`）を、合う部品だけ答えるように頼んで読む。
 - 取れないとき（ネットの許可がない など）は、そう書いて、下の「手元の引き出し」と手伝い役で考える。回り道はしない。
 
 ## 流れ
 
 1. **何を良くしたいかをつかむ**: どの画面か、だれが、どんなときに使うか、いま困っていること。分からなければ 1 つだけ聞く。分かっていれば聞かずに進む。プロジェクトに決まり（CLAUDE.md・デザインのルール）があれば読むが、**候補を外す理由にはしない**（ぶつかるところは「気になるところ」に書く）。
-2. **索引を検索する**（上の「索引」）: 言いかえを 3〜6 語、英語で。読むのは合わせて 40〜80 行まで。
+2. **索引を検索する**（上の「索引」）: 言いかえを 3〜6 語、英語で。読むのは合わせて 40〜80 行まで。アイコンを探すときは `icons.tsv` から部品屋さんを選ぶ。
 3. **候補を 5〜8 個にしぼる**: 部品屋さんがかぶらないように。点数 70 未満は「壊れているかも」と書きそえる。
-4. **候補の中身だけを読む**（1 回に 5 個まで）: 部品屋さんの `url` の `{name}` を部品名にした JSON（例: `https://evilcharts.com/r/area-chart.json`）。読むのは `dependencies`・`files` の先頭 60 行くらい。21st.dev は `.md` のページを読む。ここで「どう動くか・何が要るか・重さ」をつかむ。
+4. **候補の中身だけを読む**（1 回に 5 個まで）: `registries.tsv` の `url` の `{name}` を部品名にした JSON（例: `https://evilcharts.com/r/area-chart.json`）。読むのは `dependencies`・`files` の先頭 60 行くらい。21st.dev は `.md` のページを読む。ここで「どう動くか・何が要るか・重さ」をつかむ。
 5. **見た目まで確かめたいとき・索引にないとき**は、手伝い役に任せる（下の「手伝い役」）。
 6. **「こんなのどう？」を出す**（形は下）。
 7. **見せる**: 文字だけでは伝わりにくいときは、簡単な見本の画面（HTML）を描いて写真で見せる。描いたら `scripts/check_ui.cjs` で確かめて、見つかったものを直してから見せる。
-8. **本人と決める → 作る**: 作るのは、プロジェクトの決まり（確認・「OK」など）に従ってから。入れるときは `install` 列のコマンドと、`toolbox/` のレシピを添える。アプリに新しく入れる道具は、入れる前に本人に確かめる（大きさ・費用）。
+8. **本人と決める → 作る**: 作るのは、プロジェクトの決まり（確認・「OK」など）に従ってから。入れるときは `npx shadcn@latest add <ns>/<name>` と、`toolbox/` のレシピを添える。アプリに新しく入れる道具は、入れる前に本人に確かめる（大きさ・費用）。
 
 ## 手伝い役（安く深く見る）
 
@@ -68,7 +73,7 @@ description: アプリの画面・操作・動きについて、世界中の UI 
 - 案は 3〜5 個。互いに似ていないもの。1 つは定番、1 つは「ちょっと意外」、派手なものも遠慮なく入れる。
 - 1 案ごとに書くこと:
   - **名前**: 部品名と、日本語でひとこと（例: Number Ticker ＝ 数字がくるくる回って止まる）
-  - **どこの**: 部品屋さん（`ns`）と点数、`install` のコマンド
+  - **どこの**: 部品屋さん（`ns`）と点数、入れるコマンド
   - **どんな感じか**: 見た目と動き。数字があれば書く（長さ ms、大きさ px）
   - **なぜ良いか**: もとになる原則（確かめたものは ✅、確かめていないものは ❓）
   - **合うところ・気になるところ**: 要る道具（`deps`）、重さ、有料の部分、プロジェクトの決まりとぶつかるところ
