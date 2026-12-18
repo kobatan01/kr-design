@@ -1,0 +1,49 @@
+# 週 1 回、世界の部品の索引を作り直し、kobadesign.skill も作り直す（GitHub の無料枠で動く）
+name: 部品の索引を作り直す
+
+on:
+  schedule:
+    - cron: "17 20 * * 0" # 毎週月曜 3:17（タイ時間）
+  workflow_dispatch: {} # Actions の画面から手で動かすこともできる
+  push:
+    paths:
+      - "plugins/kobadesign/skills/**"
+      - "catalog/build.mjs"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: catalog
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 索引を作る
+        run: node catalog/build.mjs
+
+      - name: kobadesign.skill を作る（claude.ai に保存する用）
+        run: python3 plugins/kobadesign/skills/kobadesign/scripts/make_skill_file.py dist
+
+      - name: 変わっていたら保存する
+        run: |
+          git config user.name "koba-skills-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add catalog/data dist
+          if git diff --cached --quiet; then
+            echo "変わったところはありません"
+          else
+            git commit -m "部品の索引と kobadesign.skill を作り直した（自動）"
+            git push
+          fi

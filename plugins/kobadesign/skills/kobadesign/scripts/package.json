@@ -1,0 +1,9 @@
+{
+  "name": "kobadesign-scripts",
+  "private": true,
+  "description": "kobadesign スキルの道具（check_ui.cjs が使う axe-core）。playwright は別に入っている前提。",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "axe-core": "^4.14.1"
+  }
+}
