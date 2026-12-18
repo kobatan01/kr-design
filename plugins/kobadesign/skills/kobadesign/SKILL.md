@@ -1,6 +1,6 @@
 ---
 name: kobadesign
-description: アプリの画面・操作・動きについて、世界中の UI 部品の索引から探して「こんなのどう？」と案を出す相棒。「こんなアプリを作りたい」「この画面の UI/UX を良くしたい」「ボタンを押したときの反応を良くしたい」「動きを決めたい」「ほかのアプリはどうしてる？」「いい案ある？」「こんな部品ない？」のとき、また画面・部品・操作・アニメーションを新しく作る／直すときに使う。週 1 回作り直す索引（shadcn 形式の部品屋さん約 600 件・部品約 12 万個と 21st.dev）を検索し、候補の中身だけを読んで、似ていない案を複数、入れ方と一緒に出す。派手な動き・3D・エフェクトも候補に入れる。部品やライブラリを選ぶとき（shadcn/ui・Radix UI・Tailwind CSS・Lucide・Motion・Magic UI・Aceternity・Floating UI・cmdk・Sonner・Embla Carousel・dnd kit・Recharts・Storybook・axe-core・Playwright・UI UX Pro Max）、デザインシステムを作るとき、描いた画面の使いやすさを自動で確かめるときにも使う。最後に決めるのは本人。
+description: アプリの画面・操作・動きについて、世界中の UI 部品の索引から探して「こんなのどう？」と案を出す相棒。「こんなアプリを作りたい」「この画面の UI/UX を良くしたい」「ボタンを押したときの反応を良くしたい」「動きを決めたい」「ほかのアプリはどうしてる？」「いい案ある？」「こんな部品ない？」のとき、また画面・部品・操作・アニメーションを新しく作る／直すときに使う。週 1 回作り直す索引（shadcn 形式の部品屋さん約 600 件・部品約 10 万個と 21st.dev）を検索し、候補の中身だけを読んで、似ていない案を複数、入れ方と一緒に出す。派手な動き・3D・エフェクトも候補に入れる。部品やライブラリを選ぶとき（shadcn/ui・Radix UI・Tailwind CSS・Lucide・Motion・Magic UI・Aceternity・Floating UI・cmdk・Sonner・Embla Carousel・dnd kit・Recharts・Storybook・axe-core・Playwright・UI UX Pro Max）、デザインシステムを作るとき、描いた画面の使いやすさを自動で確かめるときにも使う。最後に決めるのは本人。
 ---
 
 # kobadesign —「こんなのどう？」と提案する相棒
@@ -28,7 +28,7 @@ description: アプリの画面・操作・動きについて、世界中の UI 
 
 | ファイル | 中身（タブ区切り・1 行 1 件） |
 |---|---|
-| `components.tsv`（約 12 万行・約 20MB） | 部品 1 個 1 行: `ns`（部品屋さん）・`name`・`type`（ui / component / block / hook / page など）・`title`・`description`・`deps`（要る道具）・`health`（入れられるか・壊れていないかの点数 0〜100）・`rank`（部品屋さんの人気の点数） |
+| `components.tsv`（約 10 万行・約 19MB） | 部品 1 個 1 行: `ns`（部品屋さん）・`name`・`type`（ui / component / block / hook / page など）・`title`・`description`・`deps`（要る道具）・`health`（入れられるか・壊れていないかの点数 0〜100）・`rank`（部品屋さんの人気の点数） |
 | `registries.tsv`（約 600 行） | 部品屋さん 1 件 1 行: 状態・点数・人気・部品の数・ホームページ・説明・`url`（部品の JSON の置き場。`{name}` を部品名に変える） |
 | `icons.tsv` | アイコン・ロゴ・旗の集まり（数が多すぎるので、部品屋さんごとの件数だけ） |
 | `21st.tsv` | 21st.dev の部品（名前と、AI が読める .md のページ） |
