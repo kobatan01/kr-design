@@ -1,6 +1,6 @@
-# koba-skills
+# kr-design
 
-小林さんの自作スキルの置き場。ここが正本で、ほかのリポジトリにはコピーを置かない。
+小林さんの自作スキルの置き場（リポジトリ kr-design）。ここが正本で、ほかのリポジトリにはコピーを置かない。
 
 ## 中身
 
@@ -17,12 +17,12 @@
 **PC の Claude Code（どのプロジェクトでも使える）**
 
 ```
-/plugin marketplace add kobatan01/koba-skills
-/plugin install kobadesign@koba-skills
+/plugin marketplace add kobatan01/kr-design
+/plugin install kobadesign@kr-design
 ```
 
 - GitHub の SSH の鍵が無い PC では、先に環境変数 `CLAUDE_CODE_PLUGIN_PREFER_HTTPS=1` を入れておく。
-- `/plugin` → Marketplaces → koba-skills で、自動更新（auto-update）を入れておくと、直したものが自動で届く。
+- `/plugin` → Marketplaces → kr-design で、自動更新（auto-update）を入れておくと、直したものが自動で届く。
 
 **claude.ai（チャット・クラウドの Claude Code）**
 

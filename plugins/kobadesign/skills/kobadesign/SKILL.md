@@ -24,7 +24,7 @@ description: アプリの画面・操作・動きについて、世界中の UI 
 
 ## 索引（世界の部品の一覧。週 1 回、自動で作り直す）
 
-置き場所（公開。ログイン不要）: `https://raw.githubusercontent.com/kobatan01/koba-skills/main/catalog/data/`
+置き場所（公開。ログイン不要）: `https://raw.githubusercontent.com/kobatan01/kr-design/main/catalog/data/`
 
 | ファイル | 中身（タブ区切り・1 行 1 件） |
 |---|---|
@@ -36,7 +36,7 @@ description: アプリの画面・操作・動きについて、世界中の UI 
 - もとは shadcn が公開している部品屋さんの目録 `https://ui.shadcn.com/r/registries.json` と、各部品屋さんの `registry.json`、`https://21st.dev/llms.txt`。作り方は、このスキルのリポジトリの `catalog/build.mjs`。
 - **索引は丸ごと読まない（大きい）。** シェルが使えるときは 1 回だけ取ってきて `grep` する:
   ```bash
-  B=https://raw.githubusercontent.com/kobatan01/koba-skills/main/catalog/data
+  B=https://raw.githubusercontent.com/kobatan01/kr-design/main/catalog/data
   mkdir -p /tmp/kobacat && cd /tmp/kobacat
   [ -f components.tsv ] || curl -fsSLO $B/components.tsv -O $B/registries.tsv -O $B/21st.tsv -O $B/meta.json
   # 例: 数字が動く部品。英語の言いかえを | でつなぐ。点数（7 列目）の高い順に 40 行まで
@@ -110,10 +110,10 @@ description: アプリの画面・操作・動きについて、世界中の UI 
 
 ## 置き場所（全部のプロジェクトで使う）
 
-- **正本は GitHub の `kobatan01/koba-skills`（公開）だけ。** ほかのリポジトリにコピーを置かない（2026-12-18 ご決定。コピーはズレるため）。直すのはいつもここ。
+- **正本は GitHub の `kobatan01/kr-design`（公開）だけ。** ほかのリポジトリにコピーを置かない（2026-12-18 ご決定。コピーはズレるため）。直すのはいつもここ。
 - **PC の Claude Code**: プラグインとして入れると、どのフォルダで開いても使える。
-  - はじめて（Claude Code の中で）: `/plugin marketplace add kobatan01/koba-skills` → `/plugin install kobadesign@koba-skills`。GitHub の SSH の鍵が無い PC では、先に環境変数 `CLAUDE_CODE_PLUGIN_PREFER_HTTPS=1` を入れておく
-  - 更新: `/plugin` の Marketplaces で koba-skills を選び、自動更新（auto-update）を入れておく。手でするときは `/plugin marketplace update koba-skills`。`plugin.json` に version を書いていないので、push したものがそのまま届く（索引はネットから読むので、索引のための更新は要らない）
+  - はじめて（Claude Code の中で）: `/plugin marketplace add kobatan01/kr-design` → `/plugin install kobadesign@kr-design`。GitHub の SSH の鍵が無い PC では、先に環境変数 `CLAUDE_CODE_PLUGIN_PREFER_HTTPS=1` を入れておく
+  - 更新: `/plugin` の Marketplaces で kr-design を選び、自動更新（auto-update）を入れておく。手でするときは `/plugin marketplace update kr-design`。`plugin.json` に version を書いていないので、push したものがそのまま届く（索引はネットから読むので、索引のための更新は要らない）
   - 呼び出し: `/kobadesign:kobadesign`、または「kobadesign で案を出して」
 - **claude.ai（チャット・クラウドの Claude Code）**: `dist/kobadesign.skill` を設定のスキルで保存（アップロード）する。中身を直したときだけ保存し直す。
 - **自動実行**（`.github/workflows/catalog.yml`）: 毎週月曜に索引を作り直す。スキルを直して push したときは `kobadesign.skill` も作り直す。

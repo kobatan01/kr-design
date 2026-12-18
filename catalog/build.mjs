@@ -19,7 +19,7 @@ const HERE = dirname(fileURLToPath(import.meta.url));
 const OUT = join(HERE, "data");
 const REGISTRIES_URL = process.env.KOBA_REGISTRIES_URL || "https://ui.shadcn.com/r/registries.json";
 const TWENTYFIRST_URL = process.env.KOBA_21ST_URL || "https://21st.dev/llms.txt";
-const UA = "koba-skills-catalog/1.0 (+https://github.com/kobatan01/koba-skills)";
+const UA = "kr-design-catalog/1.0 (+https://github.com/kobatan01/kr-design)";
 const TIMEOUT_MS = 20000;
 const PARALLEL = 8;
 
