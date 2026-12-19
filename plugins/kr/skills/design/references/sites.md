@@ -119,3 +119,25 @@
 | https://component.gallery/ | 同じ部品を、いろいろな会社のデザインシステムで比べられる | × | ❓ | 無料 |
 | https://spline.design/ | 3D を作ってサイトに埋め込む道具 | × | 書き出したコード・埋め込み | 有料あり |
 | https://unicorn.studio/ | 動くエフェクト・没入感のある背景を作る道具 | × | 埋め込み | 有料あり |
+
+## 作品集・テンプレート・素材・道具（本人の一覧 2026-12-19。Haiku の手伝い役が各トップページ 1 枚だけ見て確かめた）
+
+- どれも shadcn の索引には入っていない（× ＝ 手伝い役に見に行かせる）。✅ は手伝い役が確かめたこと、❓ は確かめられなかったこと。
+
+| サイト | どんなもの | 種類 | AI で読める入口 | 有料 |
+|---|---|---|---|---|
+| https://designbookmark.com/m | 動きのついた UI 部品の集まり。見本と一部のコードは無料 | 部品 | AI 向けの頼み方のコピーだけ | 一部 |
+| https://slidshift.com/ | 発表用スライド約 1,180 枚を 45 の分類で集め、Figma や AI に写せる | テンプレート | MCP（試験版） | 一部 |
+| https://shotreel.app/ | 画像や短い動画を、ブラウザでくり返し再生の動画にする道具 | 道具 | なし | 一部 |
+| https://neaticons.com/ | 6 つの描き方・約 8,800 点のアイコン | 素材 | MCP、npm（@neaticons/react） | 一部 |
+| https://modulify.ai/templates | AI でサイトを作る Modulify の、作り済みのサイトの見本 | テンプレート | ❓ | 無料 |
+| https://modulify.ai/ | 文章で頼むと、サイトやウェブアプリを AI で作って公開する | 道具 | ❓ | ❓ |
+| https://wedoflow.com/ | Webflow 用のデザインテンプレートの販売 | テンプレート | なし | 有料 |
+| https://landdding.com/ | ウェブデザインの作品を毎日紹介し、投票で評価し合う | 作品集 | ❓ | 一部（PRO） |
+| https://motionin.design/ | 物理の動き（落ちる・はねる など）のついたウェブの区画。AI に貼る頼み方つき | 部品 | ❓ | 一部 |
+| https://wonderlist.design/ | Figma で作ったサイトのテンプレート約 130 種の買い切り販売 | テンプレート | なし | 有料 |
+| https://theinternetdesigns.com/ | X と Pinterest から集めた UI デザインの参考例 | 作品集 | GitHub へのリンクだけ | ❓ |
+| https://godly.website/ | ランディングページの作品集として有名。2026-12-19 に見たときは recent.design へ転送された（転送先は ❓） | 作品集 | ❓ | ❓ |
+| https://scrolltide.co/ | スクロールで動くウェブのテンプレートと、AI に貼る頼み方 | テンプレート | MCP のページあり（中身は ❓） | 一部（買い切り） |
+
+- 使い分け: **見た目の方向を探す**ときは作品集（landdding・theinternetdesigns・godly）、**動きを探す**ときは designbookmark・motionin・scrolltide、**アイコン**は neaticons、**発表資料**は slidshift。テンプレートの販売サイトは、形を見るだけにして中身を写さない。
