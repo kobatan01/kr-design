@@ -91,8 +91,8 @@ ns	icons	description
 @wideset	1	Wideset, the Widelab design system: React components, tokens and stylesheets.
 @paceui	3	Carefully built UI blocks for real apps and dashboards, designed to integrate smoothly from early ideas to production releases.
 @thegridcn	1	A Tron-inspired shadcn/ui theme system with Greek god color schemes, glow intensity levels, and sci-fi components like DataCard, HUD, Radar, and more.
-@getitdone	5	React primitives for complex business software from the Get IT Done design system. Radix UI based, Tailwind CSS 3, light and dark theme included.
 @al-edrisy	9	Al-Edrisy UI components, AI interfaces, and templates.
+@getitdone	5	React primitives for complex business software from the Get IT Done design system. Radix UI based, Tailwind CSS 3, light and dark theme included.
 @snapcn	5	Remotion video components for React: animation and motion graphics for product demo videos. Text reveals, karaoke captions, device mockups, logo stings and ful…
 @t0	2	Angular components in the shadcn style, built on ui-sdk. 62 components, blocks, themes and motion, as source you own.
 @motion-lexicon	1	Copy-ready React page blocks and motion components with bilingual previews, reduced-motion paths, and shadcn Registry delivery.
@@ -207,8 +207,8 @@ ns	icons	description
 @pmndrs	1	The Poimandres design system: Material Design 3 colours, fonts, a shadcn preset, logos, Figma tokens and brand guidelines for pmndrs apps.
 @navui	7	shadcn-compatible React components and blocks with thoughtful motion.
 @framecn	1	Beautiful videos, made simple. Ready to use, customizable video components for React.
-@moumenlab	1	A small lab of the components we build every day, rethought for better feel.
 @twe	11	Blocks, pages and templates for SaaS and AI products, built on shadcn/ui. Free and Pro.
+@moumenlab	1	A small lab of the components we build every day, rethought for better feel.
 @gaia	1	Production-ready UI components designed for building beautiful AI assistants and conversational interfaces, from the team behind GAIA.
 @grootstudio	2	A premium, open source component registry for SEO-friendly, high-performance React applications
 @animateicons	1500	Animated Lucide and Huge style icons for React, built with motion/react. Each icon installs as a single editable file.
