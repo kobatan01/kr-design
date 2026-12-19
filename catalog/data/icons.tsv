@@ -201,6 +201,7 @@ ns	icons	description
 @doodle-icons	2	200+ free hand-drawn React icons that draw themselves in and wiggle, each installed as its own source file. MIT licensed; a paid Pro set is sold separately.
 @spell	1	Beautiful, sophisticated UI components designed for modern React and Tailwind CSS applications.
 @spark-ui	2	Open-source React components and animated UI building blocks, installable as source with the shadcn CLI.
+@onchain-ui	2	Web3 components for shadcn apps. Wallet identity, token logos, balances, and market UI primitives for EVM products.
 @satoriui	1	A comprehensive suite of high-fidelity interaction components. It offers motion-driven components that designed with motion-react and tailwindcss, that blends …
 @tokenui	1	Beautiful, interactive documentation components for your design tokens following industry standards.
 @pmndrs	1	The Poimandres design system: Material Design 3 colours, fonts, a shadcn preset, logos, Figma tokens and brand guidelines for pmndrs apps.

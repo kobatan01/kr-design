@@ -64,7 +64,7 @@ ns	status	health	rank	items	homepage	description	url
 @overtrue	healthy	99	97.2	296	https://ui.overtrue.xyz	Editable components and blocks for admin panels, dashboards, and consoles. Built with shadcn/ui and Tailwind CSS.	https://ui.overtrue.xyz/r/{name}.json
 @vip-ui	healthy	99	97.2	292	https://vip-ui.dev	Accessible, motion-rich React components, blocks, and charts built on React Aria and Tailwind CSS v4.	https://vip-ui.dev/r/{name}.json
 @preskok	healthy	99	97.2	292	https://ui-three-mu.vercel.app	Accessible, production-ready React components built with React Aria Components and Tailwind CSS.	https://ui-three-mu.vercel.app/r/{name}.json
-@al-edrisy	healthy	97	97.1	484	https://al-edrisy.com/components	Al-Edrisy UI components, AI interfaces, and templates.	https://al-edrisy.com/r/{name}.json
+@al-edrisy	healthy	97	97.1	494	https://al-edrisy.com/components	Al-Edrisy UI components, AI interfaces, and templates.	https://al-edrisy.com/r/{name}.json
 @knowns-ui	healthy	99	97.1	288	https://ui.knowns.dev	The UI kit for AI products: live agent views, chat, app screens and marketing blocks for React, installed as source you own.	https://ui.knowns.dev/r/{name}.json
 @smoothui	healthy	99	97.0	280	https://smoothui.dev	A collection of beautifully crafted motion components built with React, Framer Motion, and TailwindCSS. Designed to elevate microinteractions, each component focuses on smooth animations, subtle feed…	https://smoothui.dev/r/{name}.json
 @7ovr	healthy	99	97.0	279	https://7ovr.com	A collection of shadcn/ui blocks and page templates for building modern, fast, and beautiful websites. Built on Base UI. Works with CLI and presets.	https://7ovr.com/r/{name}.json

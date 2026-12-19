@@ -33672,6 +33672,16 @@ ns	name	type	title	description	deps	health	rank
 @al-edrisy	focal-point-picker	ui	Focal Point Picker	Focal Point Picker — Draggable crosshair focal point picker with live x/y readout.	lucide-react	97	97.1
 @al-edrisy	photo-straighten	ui	Photo Straighten	Photo Straighten — Angle slider from -45 to +45 deg with rotated grid frame preview.	lucide-react	97	97.1
 @al-edrisy	contact-sheet	ui	Contact Sheet	Contact Sheet — Selectable photo contact sheet grid with frame numbers and picks.	lucide-react	97	97.1
+@al-edrisy	liquid-cursor	ui	Liquid Cursor	Pointer-tracking liquid cursor pill inside a container		97	97.1
+@al-edrisy	liquid-fab	ui	Liquid FAB	Floating action button with expandable sub-actions	lucide-react	97	97.1
+@al-edrisy	pour-progress	ui	Pour Progress	Smooth progress bar with tabular percentage readout		97	97.1
+@al-edrisy	marquee-text	ui	Marquee Text	Infinite horizontal ticker with pause-on-hover		97	97.1
+@al-edrisy	flip-clock	ui	Flip Clock	Split-flap digital clock with tabular numerals		97	97.1
+@al-edrisy	margin-notes	ui	Margin Notes	Editorial layout with numbered inline margin notes		97	97.1
+@al-edrisy	highlighter	ui	Highlighter	Marker-pen text highlight, underline, and box styles		97	97.1
+@al-edrisy	ink-stamp	ui	Ink Stamp	Tilted rubber-stamp badge with dashed ink border		97	97.1
+@al-edrisy	like-burst	ui	Like Burst	Interactive like button with count and press feedback	lucide-react	97	97.1
+@al-edrisy	ticket-tear	ui	Ticket Tear	Perforated ticket card with tear-to-redeem stub	lucide-react	97	97.1
 @al-edrisy	saas-launch	block	SaaS Launch	Dark-first SaaS launch landing page featuring a shader-tinted hero, scramble-hover navigation, animated feature tags, scroll-drawn SVG acce…	lucide-react,motion,figma-squircle,https://al-edrisy.com/r/shader-tint.json,https://al-edrisy.com/r…	97	97.1
 @al-edrisy	ai-assistant	block	AI Assistant Workspace	Full-featured AI chat workspace with a collapsible conversation sidebar, Siri-orb voice and thinking state, model combobox picker, dynamic …	lucide-react,motion,https://al-edrisy.com/r/chat-template.json,https://al-edrisy.com/r/siri-orb.jso…	97	97.1
 @al-edrisy	event-invite	block	Event Invite & Memories	Editorial event invite page with an interactive hero, draggable photo stack and tabbed memories gallery, timeline scrubber, pinned guest an…	lucide-react,motion,https://al-edrisy.com/r/apple-invites.json,https://al-edrisy.com/r/photo-stack.…	97	97.1
@@ -74427,6 +74437,20 @@ ns	name	type	title	description	deps	health	rank
 @spark-ui	receipt	component	Receipt	A polished payment receipt with ticket details, card information, and a decorative barcode.		98	88.0
 @spark-ui	interactive-pets	component	Interactive Pets	A playful draggable cat with feeding reactions and idle animations.	framer-motion	98	88.0
 @spark-ui	interactive-pets-demo	component	Interactive Pets Demo	Demo of the Interactive Pets playground with custom messages and an event log.	framer-motion	98	88.0
+@onchain-ui	address-display	ui	Address Display	Displays an EVM wallet address with copy-to-clipboard and an optional block explorer link.	viem@2.55.19,sonner,lucide-react,@onchain-ui/sonner	98	88.0
+@onchain-ui	address-identity	ui	Address Identity	Resolves an EVM address to an ENS or Base name with optional avatar, copy-to-clipboard, and explorer link.	viem@2.55.19,sonner,lucide-react,@onchain-ui/sonner	98	88.0
+@onchain-ui	amount-input	ui	Amount Input	Controlled decimal string input for token amounts. Preserves precision and incomplete edits, with an optional fractional digit limit.	input	98	88.0
+@onchain-ui	asset-input	ui	Asset Input	Labeled amount field for swaps, sells, and deposits, with slots for token selection, supporting text, balances, and actions. No wallet prov…	input,field	98	88.0
+@onchain-ui	asset-row	ui	Asset Row	Displays a practical portfolio or watchlist row from token identity, network, amount, value, and change.	lucide-react,viem@2.55.19,tooltip	98	88.0
+@onchain-ui	chain-select	ui	Chain Select	Network selector for wallet switching or filtering, with optional all-networks and unsupported-chain states.	viem@2.55.19,dropdown-menu,tooltip	98	88.0
+@onchain-ui	connect-wallet	block	Connect Wallet	A complete connect, identity, and disconnect surface wired to wagmi.	accounts@0.14.0,wagmi@3.7.6,viem@2.55.19,sonner,lucide-react,@onchain-ui/sonner	98	88.0
+@onchain-ui	connector-list	ui	Connector List	A wallet picker list with icons, pending state, and a no-wallet-detected fallback.	lucide-react	98	88.0
+@onchain-ui	sonner	ui	Sonner	Toast notifications themed by your app's CSS tokens. A framework-agnostic Toaster with no next-themes dependency.	sonner,lucide-react	98	88.0
+@onchain-ui	token-balance	ui	Token Balance	Displays a token amount with optional logo, fiat value, and change.	lucide-react,viem@2.55.19,tooltip	98	88.0
+@onchain-ui	token-price	ui	Token Price	Formats token prices with optional positive, negative, or neutral change.	lucide-react	98	88.0
+@onchain-ui	token-stack	ui	Token Stack	Displays overlapping token logos for baskets, pools, routes, and portfolio rows.	viem@2.55.19,tooltip	98	88.0
+@onchain-ui	use-available-connectors	hook	useAvailableConnectors	Filters unavailable injected wallets while preserving mobile and remote wagmi connectors.	wagmi@3.7.6	98	88.0
+@onchain-ui	wallet-button	ui	Wallet Button	The connected-wallet pill: resolved identity, network mark, and a disclosure chevron.	viem@2.55.19,sonner,lucide-react,@onchain-ui/sonner,tooltip	98	88.0
 @manifest	contact-form	block	Contact Form	A complete contact form with name fields, phone with country selector, email, message textarea, and file attachment.	lucide-react,button,input,label,popover	96	87.9
 @manifest	date-time-picker	block	Date & Time Picker	A Calendly-style date and time picker with calendar, available time slots, and timezone display.	lucide-react,button,popover	96	87.9
 @manifest	issue-report-form	block	Issue Report Form	A compact issue reporting form for team members with categories, impact/urgency levels, and file attachments.	lucide-react,button,input,label,select	96	87.9
