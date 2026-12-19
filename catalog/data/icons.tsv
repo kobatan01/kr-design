@@ -50,15 +50,15 @@ ns	icons	description
 @evilcharts	2	EvilCharts is an open-source chart UI website built with shadcn and Recharts, beautifully designed and handcrafted.
 @keyframeui	1	Animated React components built with Tailwind CSS, Motion and GSAP, installable with the shadcn CLI.
 @overtrue	1	Editable components and blocks for admin panels, dashboards, and consoles. Built with shadcn/ui and Tailwind CSS.
-@vip-ui	1	Accessible, motion-rich React components, blocks, and charts built on React Aria and Tailwind CSS v4.
 @preskok	1	Accessible, production-ready React components built with React Aria Components and Tailwind CSS.
+@vip-ui	1	Accessible, motion-rich React components, blocks, and charts built on React Aria and Tailwind CSS v4.
 @knowns-ui	2	The UI kit for AI products: live agent views, chat, app screens and marketing blocks for React, installed as source you own.
 @smoothui	6	A collection of beautifully crafted motion components built with React, Framer Motion, and TailwindCSS. Designed to elevate microinteractions, each component f…
 @7ovr	5	A collection of shadcn/ui blocks and page templates for building modern, fast, and beautiful websites. Built on Base UI. Works with CLI and presets.
 @svgl	686	A beautiful library with SVG logos.
 @minidev	8	500+ free components, blocks and motion pieces for product UI: data tables, billing, settings, command palettes and AI chat. Built on Base UI, Tailwind CSS v4 …
-@tealmac	12	Accessible React and Tailwind CSS v4 components, blocks, templates, charts and themes for shadcn/ui, with keyboard, screen reader, reduced motion and dark mode…
 @ndeko	2	React components, blocks and templates that animate every change of state, built on Base UI, motion and Tailwind CSS 4, with an MCP server.
+@tealmac	12	Accessible React and Tailwind CSS v4 components, blocks, templates, charts and themes for shadcn/ui, with keyboard, screen reader, reduced motion and dark mode…
 @rescript-shadcn	1	Shadcn components rewritten in Rescript, compatible with shadcn CLI.
 @devl	6	Hand-crafted layouts and UI primitives for shipping fast.
 @magicui	1	UI Library for Design Engineers. 150+ free and open-source animated components and effects built with React, Typescript, Tailwind CSS, and Motion. Perfect comp…
