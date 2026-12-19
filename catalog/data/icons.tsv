@@ -50,9 +50,9 @@ ns	icons	description
 @evilcharts	2	EvilCharts is an open-source chart UI website built with shadcn and Recharts, beautifully designed and handcrafted.
 @keyframeui	1	Animated React components built with Tailwind CSS, Motion and GSAP, installable with the shadcn CLI.
 @overtrue	1	Editable components and blocks for admin panels, dashboards, and consoles. Built with shadcn/ui and Tailwind CSS.
+@al-edrisy	11	Al-Edrisy UI components, AI interfaces, and templates.
 @vip-ui	1	Accessible, motion-rich React components, blocks, and charts built on React Aria and Tailwind CSS v4.
 @preskok	1	Accessible, production-ready React components built with React Aria Components and Tailwind CSS.
-@al-edrisy	11	Al-Edrisy UI components, AI interfaces, and templates.
 @knowns-ui	2	The UI kit for AI products: live agent views, chat, app screens and marketing blocks for React, installed as source you own.
 @smoothui	6	A collection of beautifully crafted motion components built with React, Framer Motion, and TailwindCSS. Designed to elevate microinteractions, each component f…
 @7ovr	5	A collection of shadcn/ui blocks and page templates for building modern, fast, and beautiful websites. Built on Base UI. Works with CLI and presets.
@@ -133,8 +133,8 @@ ns	icons	description
 @drift-ui	2	The hard components shadcn/ui doesn't ship: a cron input that reads back in plain English, a filter builder with AND/OR groups and a recurrence editor for RRUL…
 @payload-components	8	MIT registry of typed Payload CMS blocks for Payload v3 + Next.js. Each block installs as reviewable source; the companion CLI also wires collection config, Re…
 @uiarc	2	React components and blocks with motion built in. Source you own, with Markdown docs and llms.txt so AI tools install them correctly.
-@corsair-ui	1	Copy-and-own React components for Tailwind CSS 3 and 4: forms, overlays, site chrome, motion, animated text and backgrounds.
 @reui	34	Free shadcn/ui components and copy-paste examples, plus custom ReUI primitives, forever.
+@corsair-ui	1	Copy-and-own React components for Tailwind CSS 3 and 4: forms, overlays, site chrome, motion, animated text and backgrounds.
 @ncdai	7	Pixel-perfect, uniquely crafted.
 @quill	1	An editorial design system for digital products — warm neutral grounds, ink-toned type, five themes and four accents, 51 blocks, WCAG 2.1 AA, and agent-ready d…
 @sortui	2	A design system built on shadcn/ui: every component restyled on one token set, plus AI chat, diff and usage components and ready-made blocks.
@@ -188,9 +188,9 @@ ns	icons	description
 @xevrion	2	A lab of small, crafted interaction experiments for React, built with Tailwind CSS v4 and Motion. Buttons, inputs, cards and playful objects, each with a live …
 @limeplay	1	Modern UI Library for building media players in React. Powered by Shaka Player.
 @exabase	1	A collection of UI components based on the exaBase Design System, built with React and Tailwind CSS.
+@ns-ui	1	389 animated React components for Tailwind v4 and React 19, with a CLI and an MCP server.
 @akoder	1	Motion-rich React components and data visualizations — dotted world maps, GitHub activity maps, sliders, carousels, and terminal-style blocks built on Tailwind…
 @openstatus	1	Hand-crafted, accessible components for building beautiful status pages.
-@ns-ui	1	389 animated React components for Tailwind v4 and React 19, with a CLI and an MCP server.
 @chewypixel	1	Animated components from the Chewypixel templates, built with Motion.
 @frame	2	React components for AI agent and conversational interfaces, including chat, messages, confirmations, and workflow states.
 @mcpblocks	1	Claude-native React UI components and host tokens for MCP Apps, built on Tailwind CSS v4 with mobile safe areas and conformance checks.
