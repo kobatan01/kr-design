@@ -1,9 +1,9 @@
 {
-  "built_at": "2026-12-20T06:56:50.299Z",
+  "built_at": "2026-12-20T10:25:37.792Z",
   "registries": 616,
-  "registries_with_items": 600,
-  "components": 98150,
-  "icon_items_skipped": 53387,
+  "registries_with_items": 605,
+  "components": 99460,
+  "icon_items_skipped": 53405,
   "twentyfirst_links": 41,
   "sources": [
     "https://ui.shadcn.com/r/registries.json",
