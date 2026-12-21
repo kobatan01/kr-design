@@ -50,8 +50,8 @@ ns	icons	description
 @klarhimmel	4	Free landing page blocks and sections for marketing sites: heroes, pricing, features, FAQs, testimonials and CTAs for React 19 and Tailwind 4 on one design sys…
 @evilcharts	2	EvilCharts is an open-source chart UI website built with shadcn and Recharts, beautifully designed and handcrafted.
 @keyframeui	1	Animated React components built with Tailwind CSS, Motion and GSAP, installable with the shadcn CLI.
-@overtrue	1	Editable components and blocks for admin panels, dashboards, and consoles. Built with shadcn/ui and Tailwind CSS.
 @ecommerceui	1	Direct-response ecommerce components for shadcn/ui — bundle and tier selectors, subscribe-and-save, offer and upsell blocks, sticky add-to-cart, trust badges a…
+@overtrue	1	Editable components and blocks for admin panels, dashboards, and consoles. Built with shadcn/ui and Tailwind CSS.
 @vip-ui	1	Accessible, motion-rich React components, blocks, and charts built on React Aria and Tailwind CSS v4.
 @preskok	1	Accessible, production-ready React components built with React Aria Components and Tailwind CSS.
 @avara-ui	7	Animated React components and website sections you install as source, themed with CSS variables for Next.js and Vite.
@@ -74,8 +74,8 @@ ns	icons	description
 @bundui	11	A collection of 150+ handcrafted UI components built with Tailwind CSS and shadcn/ui, covering marketing, e-commerce, dashboards, real estate, and more.
 @aicanvas	5	Animated React components with AI reproduction prompts, alongside full design systems and templates. Install via CLI or aicanvas MCP, compatible with Claude Co…
 @lema-ds	6	Enterprise-grade design system and component library for LEMA-UFPB
-@shadcnui-blocks	12	A collection of premium, production-ready shadcn/ui blocks, components and templates.
 @al-edrisy	12	Al-Edrisy UI components, AI interfaces, and templates.
+@shadcnui-blocks	12	A collection of premium, production-ready shadcn/ui blocks, components and templates.
 @t0	2	Angular components in the shadcn style, built on ui-sdk. 62 components, blocks, themes and motion, as source you own.
 @goodui	1	Animated components and app blocks for shadcn: scheduling, dashboards, AI chat and more. 132 components and 39 blocks free under MIT, with an optional Pro tier.
 @bjork-ui	1	Production-ready animated interface components, primitives, and WebGL shader studies for React and Tailwind CSS.
@@ -102,15 +102,15 @@ ns	icons	description
 @silicon-ui	1	Free, open source React components and blocks with calm, physical motion. Live previews with editable props, Markdown docs and llms.txt for AI tools.
 @oui	5	React Aria Components with shadcn characteristics.Copy-and-paste react aria components that run side-by-side with shadcn components.
 @velora	4	100 animated React components and 31 free section blocks for Tailwind CSS 4 — accessible, reduced-motion safe and MIT licensed.
-@litt	1	Technical precision, lit from above. Controls, overlays, data and agent components on warm stone neutrals, with glass only on what floats. Every token is prefi…
 @caliper	1	React components, blocks and complete product screens drawn to one specification. Accessible by default, with every state designed. Free parts are MIT and inst…
+@litt	1	Technical precision, lit from above. Controls, overlays, data and agent components on warm stone neutrals, with glass only on what floats. Every token is prefi…
 @ghost-ui	1	Ghost UI offers 100+ React components for calm, welcoming interfaces. The design gives people room to think and makes important actions easy to spot. Recurring…
 @beamline	1	Free MIT React components from Beamline UI, with the base styles and looks they need. The complete system of components and app screens for coding agents is at…
 @affectui	5	Agent-ready React components for AI products – tool calls, thinking states, approvals, chat and inputs. One file each, no dependencies.
-@atroui	3	Dark-first React / Next.js components and marketing blocks. Install with the shadcn CLI and own the source.
 @shipbits	42	Animated React components and SVG icons with customizable live previews, including a leather wallet, reorderable cards, and a draggable route map.
-@sunui	1	Animated React and Tailwind blocks built with craft: real springs, a pressed state on everything, quiet layered shadows. Product pages, campaigns, feedback, na…
+@atroui	3	Dark-first React / Next.js components and marketing blocks. Install with the shadcn CLI and own the source.
 @kashi	1	A Persian, RTL-first design system: Jalali date pickers, Iranian national ID, bank card and IBAN inputs, an Iran provinces map and 70+ accessible React compone…
+@sunui	1	Animated React and Tailwind blocks built with craft: real springs, a pressed state on everything, quiet layered shadows. Product pages, campaigns, feedback, na…
 @honestui	6	React UI components, animated interactions, shaders, and charts distributed as editable source.
 @pestoui	3	Free, open-source React components for agent and dashboard products, built on Radix and Tailwind CSS v4.
 @bevel	1	Tactile, skeuomorphic React components for real product work: guarded switches, annunciators, motorized faders, split-flap boards. Base UI and Tailwind CSS v4.
