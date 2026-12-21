@@ -7,16 +7,15 @@ ns	icons	description
 @vadivam	5	Pixel-perfect 24px outline icons as copy-in React components, with shared size, color, and stroke props.
 @000h-cojeev	1705	Expressive React components with organic shapes, purposeful motion, and source you can make your own.
 @hairline	1295	Interaction-first React components where every change of state morphs: one file each, no animation library, hairline borders.
-@watermelon	3	Free, open-source React components, animated interactions, blocks, dashboards, and templates for shadcn/ui projects. Install with the shadcn CLI and own the so…
 @astryx	33	Meta's open source design system: accessible React components, hooks, examples, and page templates. Components install as re-exports of the Astryx package; exa…
-@0nlytype	3	A component library made of type and nothing else: every control, sign and ornament is set in words. Two typefaces, one accent and a great deal of space.
 @uiable	43	Free, open-source UI component library built with Next.js, React 19, Tailwind CSS v4, and shadcn/ui — beautifully designed components you can copy, customize, …
+@0nlytype	3	A component library made of type and nothing else: every control, sign and ornament is set in words. Two typefaces, one accent and a great deal of space.
 @esuiss	1	Copy-paste components, patterns, interactions, charts and blocks for React with Next.js and Vite, React Native with Expo, SwiftUI and Jetpack Compose.
 @animate-ui	773	A fully animated, open-source React component distribution. Browse a list of animated primitives, components and icons you can install and use in your projects.
 @siteplane	4	Finished React components with every state and micro-interaction built in, plus a skill for your coding agent. Free with full source.
 @01orbital	9	Components, blocks and original art for shadcn: rich surfaces, quiet motion, and orbs. A free library under MIT, with full access to the rest.
-@ballmac	3	Accessible React and Tailwind v4 components, blocks and templates with native-app motion, built-in keyboard, RTL and translation support, and an MCP server for…
 @weinc	36	Free MIT-licensed React + Tailwind components, sections and page blocks from WeInc, built for landing pages, SaaS and small business sites.
+@ballmac	3	Accessible React and Tailwind v4 components, blocks and templates with native-app motion, built-in keyboard, RTL and translation support, and an MCP server for…
 @intentui	8	Accessible React component library to copy, customize, and own your UI.
 @reactframe	11	Animated React components, blocks and elements built with Tailwind CSS and Motion. 150+ free, open-source items install with the shadcn CLI; premium components…
 @prosekit	5	Powerful and flexible rich text editor for React, Vue, Preact, Svelte, and SolidJS.
@@ -43,6 +42,7 @@ ns	icons	description
 @hirael	6	A collection of shadcn/ui components, blocks and page templates for building modern, fast and beautiful websites. Built on Radix UI and Base UI. Works with the…
 @hyperblur	15	Copy-paste React visual effects, components and page blocks. One shadcn command to install, MCP server for coding agents.
 @stealth	4	Components that feel alive. A micro-interaction-rich React library: rich motion on every interaction, production-ready with full keyboard, screen reader and re…
+@avara-ui	7	Animated React components and website sections you install as source, themed with CSS variables for Next.js and Vite.
 @plate	3	AI-powered rich text editor for React.
 @flagcn	3	Accessible, source-owned flag components for shadcn/ui with 306 flags in SVG, PNG, WebP, and JPEG plus 4:3, 1:1, and original ratios.
 @heroicons-animated	316	An open-source collection of 316 beautifully animated heroicons for your projects.
@@ -54,7 +54,6 @@ ns	icons	description
 @overtrue	1	Editable components and blocks for admin panels, dashboards, and consoles. Built with shadcn/ui and Tailwind CSS.
 @vip-ui	1	Accessible, motion-rich React components, blocks, and charts built on React Aria and Tailwind CSS v4.
 @preskok	1	Accessible, production-ready React components built with React Aria Components and Tailwind CSS.
-@avara-ui	7	Animated React components and website sections you install as source, themed with CSS variables for Next.js and Vite.
 @knowns-ui	2	The UI kit for AI products: live agent views, chat, app screens and marketing blocks for React, installed as source you own.
 @7ovr	5	A collection of shadcn/ui blocks and page templates for building modern, fast, and beautiful websites. Built on Base UI. Works with CLI and presets.
 @svgl	686	A beautiful library with SVG logos.
@@ -73,10 +72,10 @@ ns	icons	description
 @svelte-bits	3	An open source collection of high quality, animated, interactive & fully customizable Svelte components for building stunning, memorable user interfaces.
 @bundui	11	A collection of 150+ handcrafted UI components built with Tailwind CSS and shadcn/ui, covering marketing, e-commerce, dashboards, real estate, and more.
 @aicanvas	5	Animated React components with AI reproduction prompts, alongside full design systems and templates. Install via CLI or aicanvas MCP, compatible with Claude Co…
-@lema-ds	6	Enterprise-grade design system and component library for LEMA-UFPB
 @al-edrisy	12	Al-Edrisy UI components, AI interfaces, and templates.
-@shadcnui-blocks	12	A collection of premium, production-ready shadcn/ui blocks, components and templates.
+@lema-ds	6	Enterprise-grade design system and component library for LEMA-UFPB
 @t0	2	Angular components in the shadcn style, built on ui-sdk. 62 components, blocks, themes and motion, as source you own.
+@shadcnui-blocks	12	A collection of premium, production-ready shadcn/ui blocks, components and templates.
 @goodui	1	Animated components and app blocks for shadcn: scheduling, dashboards, AI chat and more. 132 components and 39 blocks free under MIT, with an optional Pro tier.
 @bjork-ui	1	Production-ready animated interface components, primitives, and WebGL shader studies for React and Tailwind CSS.
 @miseui	2	Whole screens, palettes and living effects for developers who do not design, each with the psychology behind its shape and a rule for when not to use it.
@@ -99,6 +98,7 @@ ns	icons	description
 @ns-ui	1	389 animated React components for Tailwind v4 and React 19, with a CLI and an MCP server.
 @motion-lexicon	1	Copy-ready React page blocks and motion components with bilingual previews, reduced-motion paths, and shadcn Registry delivery.
 @organui	1	Healthcare and life sciences components: 3D organ viewers, anatomy trees, vital signs, lab results, ECG traces, medication schedules and molecule viewers.
+@easeui	2	Open-source React components with natural motion, installable as source.
 @silicon-ui	1	Free, open source React components and blocks with calm, physical motion. Live previews with editable props, Markdown docs and llms.txt for AI tools.
 @oui	5	React Aria Components with shadcn characteristics.Copy-and-paste react aria components that run side-by-side with shadcn components.
 @velora	4	100 animated React components and 31 free section blocks for Tailwind CSS 4 — accessible, reduced-motion safe and MIT licensed.
@@ -134,12 +134,11 @@ ns	icons	description
 @chamaac	63	A collection of beautiful, animated components to elevate your web projects instantly.
 @drift-ui	2	The hard components shadcn/ui doesn't ship: a cron input that reads back in plain English, a filter builder with AND/OR groups and a recurrence editor for RRUL…
 @payload-components	8	MIT registry of typed Payload CMS blocks for Payload v3 + Next.js. Each block installs as reviewable source; the companion CLI also wires collection config, Re…
-@uiarc	2	React components and blocks with motion built in. Source you own, with Markdown docs and llms.txt so AI tools install them correctly.
 @designali	5	Where thoughtful design meets production-ready code. I design and build digital experiences that look great, feel intuitive, and work beautifully.
-@corsair-ui	1	Copy-and-own React components for Tailwind CSS 3 and 4: forms, overlays, site chrome, motion, animated text and backgrounds.
 @reui	34	Free shadcn/ui components and copy-paste examples, plus custom ReUI primitives, forever.
 @ncdai	7	Pixel-perfect, uniquely crafted.
 @quill	1	An editorial design system for digital products — warm neutral grounds, ink-toned type, five themes and four accents, 51 blocks, WCAG 2.1 AA, and agent-ready d…
+@uiarc	2	React components and blocks with motion built in. Source you own, with Markdown docs and llms.txt so AI tools install them correctly.
 @sortui	2	A design system built on shadcn/ui: every component restyled on one token set, plus AI chat, diff and usage components and ready-made blocks.
 @wigggle-ui	1	A beautiful collection of copy-and-paste widgets for your next project.
 @rhoe	1	Rhoe UI is a React component library that uses spatial morphing: the smallest element — a button, an input, a trigger — morphs and expands into the full panel,…
@@ -171,8 +170,8 @@ ns	icons	description
 @cult-ui	4	Cult UI is a rare, curated set of shadcn-compatible, headless and composable components—tastefully animated with Framer Motion.
 @1st-pouf	1	Puffy, pastel claymorphism components and app blocks for React, built with Tailwind CSS v4 and Radix UI.
 @ericts	1	Motion-focused shadcn-compatible components, hooks, and blocks for polished React interfaces.
-@tetra-ui	1	Delightful components for a clean, accessible and modern component library for React Native.
 @nexus-labs	77	Motion-native animated components for Next.js — backgrounds, heroes, inputs, carousels, and more. Open source. Copy-ready TypeScript.
+@tetra-ui	1	Delightful components for a clean, accessible and modern component library for React Native.
 @soralabs	7	Motion-first React primitives and animated UI components for shadcn/ui. Copy, customize, and ship fluid interfaces.
 @isometric	1	Isometric line figures and UI primitives for React. SVG drawings that answer the pointer, and buttons, cards and tabs that stand on their own depth.
 @liquefy-ui	1	Liquid Glass components for React: WebGL edge refraction and pointer-driven springs over accessible Base UI primitives. TypeScript, RSC-ready, with an MCP serv…
@@ -182,13 +181,13 @@ ns	icons	description
 @clover-ui	1	Modern React components for thoughtful interfaces. Built with Motion and Tailwind CSS.
 @plopui	1	Hand-drawn React UI, imperfect on purpose: sticker buttons, washi-tape tags and a marker font, built on accessible native elements (WCAG AA). Installs the @plo…
 @wa-ui	1	Production-ready WhatsApp Web UI components built on WDS design tokens with Tailwind CSS v4 and @base-ui/react.
-@shaderscn	1	Copy-paste shader sections and components for shadcn/ui, built on Paper Shaders.
 @xevrion	2	A lab of small, crafted interaction experiments for React, built with Tailwind CSS v4 and Motion. Buttons, inputs, cards and playful objects, each with a live …
+@shaderscn	1	Copy-paste shader sections and components for shadcn/ui, built on Paper Shaders.
 @exabase	1	A collection of UI components based on the exaBase Design System, built with React and Tailwind CSS.
 @limeplay	1	Modern UI Library for building media players in React. Powered by Shaka Player.
+@snow-ui	2	React 19 components with Tailwind CSS v4 theme tokens, dark mode and editable TypeScript source.
 @akoder	1	Motion-rich React components and data visualizations — dotted world maps, GitHub activity maps, sliders, carousels, and terminal-style blocks built on Tailwind…
 @openstatus	1	Hand-crafted, accessible components for building beautiful status pages.
-@snow-ui	2	React 19 components with Tailwind CSS v4 theme tokens, dark mode and editable TypeScript source.
 @chewypixel	1	Animated components from the Chewypixel templates, built with Motion.
 @mcpblocks	1	Claude-native React UI components and host tokens for MCP Apps, built on Tailwind CSS v4 with mobile safe areas and conformance checks.
 @frame	2	React components for AI agent and conversational interfaces, including chat, messages, confirmations, and workflow states.
@@ -200,8 +199,8 @@ ns	icons	description
 @spell	1	Beautiful, sophisticated UI components designed for modern React and Tailwind CSS applications.
 @spark-ui	2	Open-source React components and animated UI building blocks, installable as source with the shadcn CLI.
 @onchain-ui	2	Web3 components for shadcn apps. Wallet identity, token logos, balances, and market UI primitives for EVM products.
-@navui	7	shadcn-compatible React components and blocks with thoughtful motion.
 @satoriui	1	A comprehensive suite of high-fidelity interaction components. It offers motion-driven components that designed with motion-react and tailwindcss, that blends …
+@navui	7	shadcn-compatible React components and blocks with thoughtful motion.
 @tokenui	1	Beautiful, interactive documentation components for your design tokens following industry standards.
 @pmndrs	1	The Poimandres design system: Material Design 3 colours, fonts, a shadcn preset, logos, Figma tokens and brand guidelines for pmndrs apps.
 @prequelui	1	Animated, open-source blocks for shadcn/ui: charts, metrics, tables and feeds with purposeful motion, reduced-motion support and light/dark themes. MIT, with a…
