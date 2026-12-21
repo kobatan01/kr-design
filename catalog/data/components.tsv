@@ -59139,6 +59139,144 @@ ns	name	type	title	description	deps	health	rank
 @reui	wizard-5	block	Three step team invitation wizard with per-row role assignm…	Add member emails with inline validation and per-row roles, set sender and expiry, then review a recipients table and send-readiness checks…	cn,sonner,@reui/alert,@reui/badge,@reui/frame,@reui/stepper	99	93.0
 @reui	wizard-6	block	Five-step ecommerce product creation wizard with variant op…	Add-product flow across details, image gallery, variant option groups, pricing, and a per-variant SKU matrix table. ReUI Stepper, Badge, Al…	@base-ui/react,cn,sonner,@reui/alert,@reui/badge,@reui/stepper	99	93.0
 @reui	wizard-7	block	Four-step fund transfer wizard with payee search, currency …	Money transfer flow over a 4-step Stepper: pick payee, set amount and funding source, review, authorize with a 6-digit code. Recent-payee g…	cn,motion,sonner,@reui/alert,@reui/icon-stack,@reui/stepper	99	93.0
+@corsair-ui	use-media-query	hook	useMediaQuery	Subscribes to a CSS media query. SSR-safe: renders a fallback on the server and hydrates without a mismatch.		96	93.0
+@corsair-ui	use-in-view	hook	useInView	Whether an element is in the viewport, from IntersectionObserver, with once, margin and amount options.		96	93.0
+@corsair-ui	use-entrance	hook	useEntrance	When a one-shot entrance runs: on first paint, or once in view, without hiding server-rendered content that is already on screen.	@corsair-ui/use-in-view	96	93.0
+@corsair-ui	use-scroll-spy	hook	useScrollSpy	The id of the section on screen, for a table of contents, from one IntersectionObserver. SSR-safe, keeps the last section between two.		96	93.0
+@corsair-ui	button	ui	Button	Triggers an action. Variants default, secondary, outline, ghost, destructive and link; sizes sm, default, lg and three square icon sizes. S…	@radix-ui/react-slot,class-variance-authority,lucide-react,@corsair-ui/utils	96	93.0
+@corsair-ui	spinner	ui	Spinner	Animated status indicator for work in progress, announced as Loading.	lucide-react,@corsair-ui/utils	96	93.0
+@corsair-ui	badge	ui	Badge	Short status or metadata label. Solid, secondary and outline styles, plus success, warning and destructive statuses shown as a coloured dot.	@radix-ui/react-slot,class-variance-authority,@corsair-ui/utils	96	93.0
+@corsair-ui	label	ui	Label	Accessible name for a form control.	@radix-ui/react-label,@corsair-ui/utils	96	93.0
+@corsair-ui	input	ui	Input	Single-line text control. Its error state comes from aria-invalid, so any form library can drive it.	@corsair-ui/utils	96	93.0
+@corsair-ui	textarea	ui	Textarea	Multi-line text control with the same states as Input.	@corsair-ui/utils	96	93.0
+@corsair-ui	input-group	ui	Input Group	An input with icons, text or buttons attached on either side.	class-variance-authority,@corsair-ui/utils,@corsair-ui/input	96	93.0
+@corsair-ui	field	ui	Field	Layout for a control with its label, description and error, plus fieldset and group helpers. Independent of any form library.	class-variance-authority,@corsair-ui/utils,@corsair-ui/label	96	93.0
+@corsair-ui	form	ui	Form Field (react-hook-form)	FormField: a react-hook-form Controller laid out with Field, with the id, label and ARIA wiring done for you.	react-hook-form@^7.89.0,@corsair-ui/field	96	93.0
+@corsair-ui	checkbox	ui	Checkbox	Checkbox with checked, unchecked and indeterminate states.	@radix-ui/react-checkbox,lucide-react,@corsair-ui/utils	96	93.0
+@corsair-ui	radio-group	ui	Radio Group	A set of options where exactly one can be selected.	@radix-ui/react-radio-group,lucide-react,@corsair-ui/utils	96	93.0
+@corsair-ui	switch	ui	Switch	On/off control for settings that apply immediately.	@radix-ui/react-switch,@corsair-ui/utils	96	93.0
+@corsair-ui	select	ui	Select	Pick one option from a list, with groups, labels and separators.	@radix-ui/react-select,lucide-react,@corsair-ui/utils	96	93.0
+@corsair-ui	separator	ui	Separator	Horizontal or vertical divider.	@radix-ui/react-separator,@corsair-ui/utils	96	93.0
+@corsair-ui	card	ui	Card	Container with header, title, description, action, content and footer parts.	@corsair-ui/utils	96	93.0
+@corsair-ui	flip-card	ui	Flip Card	A card with two faces that turns over in 3D on hover, from a trigger, or from a prop.	@radix-ui/react-slot,@corsair-ui/utils,@corsair-ui/use-media-query	96	93.0
+@corsair-ui	stamp	ui	Stamp	A rubber stamp that slams onto the page: it starts large and transparent and lands rotated with a small overshoot.	@corsair-ui/utils,@corsair-ui/use-entrance	96	93.0
+@corsair-ui	alert	ui	Alert	Callout for important messages on a neutral surface; default, success, warning and destructive tones colour the icon.	class-variance-authority,@corsair-ui/utils	96	93.0
+@corsair-ui	skeleton	ui	Skeleton	Placeholder shape shown while content loads.	@corsair-ui/utils	96	93.0
+@corsair-ui	popover	ui	Popover	Floating panel anchored to a trigger, with header, title and description parts.	@radix-ui/react-popover,@corsair-ui/utils	96	93.0
+@corsair-ui	command	ui	Command	Searchable list navigated with the arrow keys; the base for comboboxes and command menus.	cmdk@^1.1.1,lucide-react,@corsair-ui/utils	96	93.0
+@corsair-ui	calendar	ui	Calendar	Month grid for picking a date, several dates or a range, with dropdown captions and week numbers. Built on DayPicker.	@daypicker/react@^10.0.1,lucide-react,@corsair-ui/utils,@corsair-ui/button	96	93.0
+@corsair-ui	date-picker	ui	Date Picker	DatePicker and DateRangePicker: a calendar in a popover behind a button that shows the chosen date or range.	@daypicker/react@^10.0.1,lucide-react,@corsair-ui/utils,@corsair-ui/button,@corsair-ui/calendar,@co…	96	93.0
+@corsair-ui	combobox	ui	Combobox	A select with a search box, for long lists of options.	lucide-react,@corsair-ui/utils,@corsair-ui/command,@corsair-ui/popover	96	93.0
+@corsair-ui	input-otp	ui	Input OTP	One-time code input drawn as separate slots, with paste and autofill support.	input-otp@^1.5.0,lucide-react,@corsair-ui/utils	96	93.0
+@corsair-ui	slider	ui	Slider	Pick a number or a range by dragging or with the arrow keys, horizontal or vertical.	@radix-ui/react-slider,@corsair-ui/utils	96	93.0
+@corsair-ui	toggle	ui	Toggle	A button that stays pressed, in default and outline variants and three sizes.	@radix-ui/react-toggle,class-variance-authority,@corsair-ui/utils	96	93.0
+@corsair-ui	toggle-group	ui	Toggle Group	A set of toggles with single or multiple selection, joined or spaced apart.	@radix-ui/react-toggle-group,class-variance-authority,@corsair-ui/utils,@corsair-ui/toggle	96	93.0
+@corsair-ui	segmented-control	ui	Segmented Control	A switch between two or more options with one thumb that slides to the active one, in three sizes. Never empty.	@radix-ui/react-toggle-group,class-variance-authority,@corsair-ui/utils,@corsair-ui/use-media-query	96	93.0
+@corsair-ui	number-input	ui	Number Input	Number field with decrement and increment buttons, min, max and step, following the spinbutton keyboard pattern.	lucide-react,@corsair-ui/utils,@corsair-ui/button,@corsair-ui/input-group	96	93.0
+@corsair-ui	password-input	ui	Password Input	Password field with a button that shows what was typed.	lucide-react,@corsair-ui/utils,@corsair-ui/button,@corsair-ui/input-group	96	93.0
+@corsair-ui	tooltip	ui	Tooltip	A short label shown on hover and keyboard focus.	@radix-ui/react-tooltip,@corsair-ui/utils	96	93.0
+@corsair-ui	reveal	ui	Reveal	Fades and moves content into place when it scrolls into view, alone or staggered in a group. Visible without JavaScript.	@radix-ui/react-slot,@corsair-ui/utils,@corsair-ui/use-in-view	96	93.0
+@corsair-ui	text-reveal	ui	Text Reveal	Reveals text word by word, when it comes into view or tied to the scroll position.	@corsair-ui/utils,@corsair-ui/use-in-view	96	93.0
+@corsair-ui	magnetic	ui	Magnetic	Pulls its content toward the mouse while hovered and springs it back on leave.	@corsair-ui/utils	96	93.0
+@corsair-ui	parallax	ui	Parallax	Drifts content at a different speed from the page as it scrolls past, with CSS scroll-driven animations and no JavaScript.	@radix-ui/react-slot,@corsair-ui/utils	96	93.0
+@corsair-ui	tilt-scroll	ui	Tilt Scroll	Content that starts tilted back in perspective and straightens as you scroll, with CSS scroll-driven animations and no JavaScript.	@radix-ui/react-slot,@corsair-ui/utils	96	93.0
+@corsair-ui	spotlight	ui	Spotlight	A soft light that follows the pointer across a surface and along its edge.	@radix-ui/react-slot,@corsair-ui/utils	96	93.0
+@corsair-ui	animated-border	ui	Animated Border	A border with a light travelling around it, paused off screen.	@corsair-ui/utils,@corsair-ui/use-in-view	96	93.0
+@corsair-ui	aurora	ui	Aurora	Slow, soft light drifting behind its content, from three radial gradients.	@corsair-ui/utils,@corsair-ui/use-in-view	96	93.0
+@corsair-ui	signature	ui	Signature	Draws SVG strokes as if by hand, with optional ink filling in behind the pen, on view or with the scroll.	@corsair-ui/utils,@corsair-ui/use-in-view	96	93.0
+@corsair-ui	path-beam	ui	Path Beam	A beam of light travelling along the paths of a flow diagram, one after another, on view, with the scroll or from your own progress.	@corsair-ui/utils,@corsair-ui/use-in-view,@corsair-ui/use-media-query	96	93.0
+@corsair-ui	copy-button	ui	Copy Button	An icon button that copies a value and swaps to a check mark, announcing it to screen readers.	lucide-react,@corsair-ui/utils,@corsair-ui/button	96	93.0
+@corsair-ui	dash-button	ui	Dash Button	A pill button whose fill gives way to a dashed outline that marches on hover.	@radix-ui/react-slot,@corsair-ui/utils,@corsair-ui/button	96	93.0
+@corsair-ui	color-swatches	ui	Color Swatches	Pick one colour from a row of swatches: a radio group with arrow keys and form support.	@radix-ui/react-radio-group,@corsair-ui/utils	96	93.0
+@corsair-ui	bars-spinner	ui	Bars Spinner	Twelve bars around a hub fading in turn, announced as Loading. No JavaScript.	@corsair-ui/utils	96	93.0
+@corsair-ui	shimmer-text	ui	Shimmer Text	A band of light sweeping across text now and then, paused off screen.	@corsair-ui/utils,@corsair-ui/use-in-view	96	93.0
+@corsair-ui	blur-text	ui	Blur Text	Text that comes into focus one character at a time, and can blur back out.	@corsair-ui/utils,@corsair-ui/use-entrance	96	93.0
+@corsair-ui	slide-text	ui	Slide Text	Words, characters or lines rising into place from below their own baseline.	@corsair-ui/utils,@corsair-ui/use-entrance	96	93.0
+@corsair-ui	flip-text	ui	Flip Text	Kinetic type in 3D: characters or words turning into place around their horizontal axis, one after another.	@corsair-ui/utils,@corsair-ui/use-entrance	96	93.0
+@corsair-ui	split-flap	ui	Split Flap	A split-flap board: when the value changes, only the characters that changed flip, like a departure board.	@corsair-ui/utils,@corsair-ui/use-in-view,@corsair-ui/use-media-query	96	93.0
+@corsair-ui	dissolve-text	ui	Dissolve Text	Words or characters surfacing at scattered moments, the same on server and client.	@corsair-ui/utils,@corsair-ui/use-entrance	96	93.0
+@corsair-ui	highlight-text	ui	Highlight Text	A marker that slides in behind a phrase, or a hand-drawn line drawn under it.	@corsair-ui/utils,@corsair-ui/use-entrance	96	93.0
+@corsair-ui	scramble-text	ui	Scramble Text	Text that decodes itself: noise sweeps across, then each character locks in.	@corsair-ui/utils,@corsair-ui/use-entrance	96	93.0
+@corsair-ui	wave-text	ui	Wave Text	Bands of colour washing through text like a swell, on one CSS animation.	@corsair-ui/utils,@corsair-ui/use-entrance	96	93.0
+@corsair-ui	text-signature	ui	Text Signature	Writes any text in any font as a signature: outlines drawn by the pen, then inked.	opentype.js@^2.0.0,@corsair-ui/signature	96	93.0
+@corsair-ui	marquee	ui	Marquee	Content scrolling in a seamless loop, pausing on focus and off screen, and draggable by the pointer.	@corsair-ui/utils,@corsair-ui/use-in-view,@corsair-ui/use-media-query	96	93.0
+@corsair-ui	line-chart	ui	Line Chart	One series as a line, with a cursor that snaps to points; a slider for keyboards and screen readers.	@corsair-ui/utils	96	93.0
+@corsair-ui	qr-code	ui	QR Code	A crisp SVG QR code in dots, rounded or square modules. Renders on the server, and can draw itself in.	qrcode@^1.5.4,@corsair-ui/utils,@corsair-ui/use-entrance	96	93.0
+@corsair-ui	tweet-card	ui	Tweet Card	A post from X in your theme, with no embed script: a card, a server component that fetches by id, and a client one.	react-tweet@^3.3.1,lucide-react,@corsair-ui/utils	96	93.0
+@corsair-ui	spotify-card	ui	Spotify Card	A track card with cover art, a link to Spotify and a preview clip that spins a record while it plays.	lucide-react,@corsair-ui/utils,@corsair-ui/spotify-track	96	93.0
+@corsair-ui	light-rays	ui	Light Rays	Soft beams of light falling from above, from a small WebGL2 shader.	@corsair-ui/utils,@corsair-ui/use-in-view	96	93.0
+@corsair-ui	warp-gradient	ui	Warp Gradient	A liquid field of colour carried along by layered noise, from one WebGL2 shader.	@corsair-ui/utils,@corsair-ui/use-in-view	96	93.0
+@corsair-ui	dialog	ui	Dialog	Modal window centred over the page, with a focus trap, overlay, close button, header, footer, title and description parts.	@radix-ui/react-dialog,lucide-react,@corsair-ui/utils	96	93.0
+@corsair-ui	alert-dialog	ui	Alert Dialog	Modal that asks the user to confirm or cancel before an action, with action and cancel buttons.	@radix-ui/react-alert-dialog,@corsair-ui/utils,@corsair-ui/button	96	93.0
+@corsair-ui	sheet	ui	Sheet	Dialog that slides in from any edge of the screen, for menus, filters and side panels.	@radix-ui/react-dialog,class-variance-authority,lucide-react,@corsair-ui/utils	96	93.0
+@corsair-ui	toast	ui	Toast	Brief notifications shown with a toast() call and a Toaster mounted once, with variants, an optional action, swipe to dismiss and screen re…	@radix-ui/react-toast,lucide-react,@corsair-ui/utils	96	93.0
+@corsair-ui	nav-link	ui	Nav Link	A navigation link that marks the current page with aria-current and data-active. Supports asChild for router links.	@radix-ui/react-slot,@corsair-ui/utils	96	93.0
+@corsair-ui	site-header	ui	Site Header	A sticky page header with brand, navigation, actions and a sheet menu for small screens, flagging data-scrolled once the page scrolls.	lucide-react,@corsair-ui/utils,@corsair-ui/button,@corsair-ui/sheet,@corsair-ui/use-in-view	96	93.0
+@corsair-ui	dock	ui	Dock	A floating bar of icon links pinned to the bottom or top of the viewport, with tooltips and an optional reveal after scrolling.	@radix-ui/react-slot,@corsair-ui/utils,@corsair-ui/tooltip,@corsair-ui/use-in-view	96	93.0
+@corsair-ui	tabs	ui	Tabs	Sections of content shown one at a time, with a segmented or underlined tab list, horizontal or vertical.	@radix-ui/react-tabs,class-variance-authority,@corsair-ui/utils	96	93.0
+@corsair-ui	avatar	ui	Avatar	A round picture of a person with a fallback while it loads or when it fails, in three sizes, plus an overlapping group.	@radix-ui/react-avatar,class-variance-authority,@corsair-ui/utils	96	93.0
+@corsair-ui	rating	ui	Rating	Stars for giving a score as a radio group, or for showing one read-only with fractional fills.	@radix-ui/react-radio-group,class-variance-authority,lucide-react,@corsair-ui/utils	96	93.0
+@corsair-ui	wave-rating	ui	Wave Rating	The rating, animated: sweeping a finger, pen or mouse across the stars lifts them in a wave that crests under the pointer, a tip shows the …	@radix-ui/react-radio-group,@corsair-ui/utils,@corsair-ui/rating,@corsair-ui/use-media-query	96	93.0
+@corsair-ui	stat	ui	Stat	Key figures as a description list: label, value and a caption with an optional trend arrow.	lucide-react,@corsair-ui/utils	96	93.0
+@corsair-ui	number-ticker	ui	Number Ticker	A number that counts up to its value when it comes into view, formatted for the locale.	@corsair-ui/utils,@corsair-ui/use-entrance	96	93.0
+@corsair-ui	code-block	ui	Code Block	A block of code with an optional caption, a language label and a copy button.	@corsair-ui/utils,@corsair-ui/copy-button	96	93.0
+@corsair-ui	corner-frame	ui	Corner Frame	A box with bracket marks on its corners, in any size, thickness, colour and inset.	@radix-ui/react-slot,@corsair-ui/utils	96	93.0
+@corsair-ui	phone-frame	ui	Phone Frame	A generic phone drawn in CSS around a screenshot or any content, with an island, a notch or no cut-out, that scales with its width.	@corsair-ui/utils	96	93.0
+@corsair-ui	browser-frame	ui	Browser Frame	A browser window drawn in CSS around a page or a screenshot, with window dots, an address field and optional actions.	@corsair-ui/utils	96	93.0
+@corsair-ui	youtube-embed	ui	YouTube Embed	A YouTube video that costs one poster image until it is played, with player controls through its ref.	lucide-react,@corsair-ui/utils,@corsair-ui/use-in-view	96	93.0
+@corsair-ui	carousel	ui	Carousel	Slides on a native scroll-snap track, with keyboard steps, previous and next buttons, dots and an optional coverflow look.	lucide-react,@corsair-ui/utils,@corsair-ui/button	96	93.0
+@corsair-ui	preloader	ui	Preloader	A full-screen cover that counts to 100 on first load, waits for your content to be ready, then fades out.	@corsair-ui/utils	96	93.0
+@corsair-ui	custom-cursor	ui	Custom Cursor	A dot and a trailing ring that follow a mouse pointer, growing over interactive elements and showing labels.	@corsair-ui/utils,@corsair-ui/use-media-query	96	93.0
+@corsair-ui	scroll-progress	ui	Scroll Progress	A reading progress bar that fills as the page scrolls, with CSS scroll-driven animations and no JavaScript.	@corsair-ui/utils	96	93.0
+@corsair-ui	scroll-background	ui	Scroll Background	A background that blends from one colour to the next as you scroll, with CSS scroll-driven animations and no JavaScript.	@corsair-ui/utils	96	93.0
+@corsair-ui	scroll-scene	ui	Scroll Scene	A scrollytelling scene: a stage pinned beside steps, crossfading to the slide of the step on screen, with a 0 to 1 scroll progress variable…	@corsair-ui/utils,@corsair-ui/use-scroll-spy	96	93.0
+@corsair-ui	wipe-transition	ui	Wipe Transition	Switches content behind a band that sweeps across it, swapping while covered, with a crossfade for phones and reduced motion.	@corsair-ui/utils,@corsair-ui/use-media-query	96	93.0
+@corsair-ui	smooth-scroll	ui	Smooth Scroll	Smooth wheel and trackpad scrolling for the page, off with reduced motion, with a scrollTo hook that works either way.	lenis@^1.3.26,@corsair-ui/use-media-query	96	93.0
+@corsair-ui	grain	ui	Grain	Film grain over a surface, from a tile of SVG noise, with an optional stepped jitter.	@corsair-ui/utils	96	93.0
+@corsair-ui	hover-reveal	ui	Hover Reveal	A second layer seen through a soft circle that follows the pointer.	@corsair-ui/utils	96	93.0
+@corsair-ui	particles	ui	Particles	Dots drifting slowly across a surface, laid out from a seed and moved with CSS alone.	@corsair-ui/utils,@corsair-ui/use-in-view	96	93.0
+@corsair-ui	topography	ui	Topography	Contour lines like a topographic map over slowly shifting terrain, from one WebGL2 shader.	@corsair-ui/utils,@corsair-ui/use-in-view	96	93.0
+@corsair-ui	roll-text	ui	Roll Text	Characters that roll up to a copy of themselves on hover or keyboard focus.	@corsair-ui/utils	96	93.0
+@corsair-ui	dropdown-menu	ui	Dropdown Menu	A menu of actions and options that opens from a button, with checkbox and radio items, labels, shortcuts and submenus.	@radix-ui/react-dropdown-menu,lucide-react,@corsair-ui/utils	96	93.0
+@corsair-ui	context-menu	ui	Context Menu	A menu of actions for an area of the page that opens on right click or long press, with checkbox and radio items, labels, shortcuts and sub…	@radix-ui/react-context-menu,lucide-react,@corsair-ui/utils	96	93.0
+@corsair-ui	navigation-menu	ui	Navigation Menu	Site navigation with links and triggers that open panels of links in a shared, animated viewport.	@radix-ui/react-navigation-menu,class-variance-authority,lucide-react,@corsair-ui/utils	96	93.0
+@corsair-ui	hover-card	ui	Hover Card	A preview card that appears while a link is hovered or focused, for supplementary content.	@radix-ui/react-hover-card,@corsair-ui/utils	96	93.0
+@corsair-ui	accordion	ui	Accordion	Stacked sections that open and close under their headings, one or several at a time, with a height animation.	@radix-ui/react-accordion,lucide-react,@corsair-ui/utils	96	93.0
+@corsair-ui	collapsible	ui	Collapsible	A region that a trigger button shows and hides, with a height animation.	@radix-ui/react-collapsible,@corsair-ui/utils	96	93.0
+@corsair-ui	progress	ui	Progress	A progress bar for tasks with a known amount, or an indeterminate one when the amount is unknown.	@radix-ui/react-progress,@corsair-ui/utils	96	93.0
+@corsair-ui	scroll-area	ui	Scroll Area	A scrolling box with thin themed scrollbars that keeps native scrolling.	@radix-ui/react-scroll-area,@corsair-ui/utils	96	93.0
+@corsair-ui	breadcrumb	ui	Breadcrumb	The trail of links from the top of a site to the current page, with separators and an ellipsis.	@radix-ui/react-slot,lucide-react,@corsair-ui/utils	96	93.0
+@corsair-ui	pagination	ui	Pagination	Page links with previous and next, an ellipsis, and a helper that works out which page numbers to show.	@radix-ui/react-slot,class-variance-authority,lucide-react,@corsair-ui/utils,@corsair-ui/button	96	93.0
+@corsair-ui	table	ui	Table	A data table on native table elements, with a scroll container, selected rows and sortable column headers.	lucide-react,@corsair-ui/utils	96	93.0
+@corsair-ui	sidebar	ui	Sidebar	An application sidebar that collapses to icons or off canvas on desktop and opens as a sheet on mobile, with a keyboard shortcut.	@radix-ui/react-slot,class-variance-authority,lucide-react,@corsair-ui/utils,@corsair-ui/button,@co…	96	93.0
+@corsair-ui	drawer	ui	Drawer	A bottom sheet dialog for phones that can also be dragged down to close.	@radix-ui/react-dialog,@corsair-ui/utils	96	93.0
+@corsair-ui	data-table	ui	Data Table	A table with sortable headers, a text filter, pagination and row selection, built on TanStack Table v9.	@tanstack/react-table@^9.2.4,@corsair-ui/utils,@corsair-ui/table,@corsair-ui/pagination,@corsair-ui…	96	93.0
+@corsair-ui	dropzone	ui	Dropzone	A file drop area on a native file input that checks type, size and count, and lists the chosen files.	lucide-react,@corsair-ui/utils,@corsair-ui/button	96	93.0
+@corsair-ui	kbd	ui	Kbd	A key or key combination shown as a small keycap, alone or in a group.	class-variance-authority,@corsair-ui/utils	96	93.0
+@corsair-ui	empty-state	ui	Empty State	What a list, table or page shows when it has nothing in it yet, with an icon, title, description and actions.	class-variance-authority,@corsair-ui/utils	96	93.0
+@corsair-ui	stepper	ui	Stepper	The steps of a multi-step flow with complete, current and upcoming states, horizontal or vertical.	lucide-react,@corsair-ui/utils	96	93.0
+@corsair-ui	timeline	ui	Timeline	A vertical list of events with a coloured dot for each status and a line joining them.	@corsair-ui/utils	96	93.0
+@corsair-ui	resizable	ui	Resizable	Panels resized by dragging or with the keyboard, side by side or stacked.	lucide-react,react-resizable-panels@^4.14.1,@corsair-ui/utils	96	93.0
+@corsair-ui	bar-chart	ui	Bar Chart	One series as vertical or horizontal bars that grow in on first view, with a keyboard slider over the bars.	@corsair-ui/utils,@corsair-ui/use-entrance	96	93.0
+@corsair-ui	area-chart	ui	Area Chart	One or more series as gradient-filled areas, stacked or overlapping, with a legend and a keyboard slider over the points.	@corsair-ui/utils,@corsair-ui/use-entrance	96	93.0
+@corsair-ui	donut-chart	ui	Donut Chart	Parts of a whole as a ring with the total in the middle and a keyboard-navigable legend of values and shares.	@corsair-ui/utils,@corsair-ui/use-entrance	96	93.0
+@corsair-ui	story-frame	ui	Story Frame	A 9:16 story preview that is the exported PNG itself, with Share (the phone's share sheet, Instagram included), Download and Copy link, and…	lucide-react,@corsair-ui/utils,@corsair-ui/button,@corsair-ui/story-export	96	93.0
+@corsair-ui	story	ui	Story	A 1080 × 1920 story put together from parts (header, eyebrow, title, grid of tiles, list of rows, highlight, image, call to action), laid o…	@corsair-ui/story-export	96	93.0
+@corsair-ui	hero	block	Hero	The opening section of a landing page with an eyebrow, a title, a description, actions and an optional media slot.	lucide-react,@corsair-ui/utils,@corsair-ui/badge,@corsair-ui/button	96	93.0
+@corsair-ui	feature-grid	block	Feature Grid	A grid of features with an icon, a title and a description under a centred section header.	lucide-react,@corsair-ui/utils,@corsair-ui/card	96	93.0
+@corsair-ui	stats	block	Stats	A row of key figures that count up when they scroll into view, under a centred section header.	@corsair-ui/utils,@corsair-ui/stat,@corsair-ui/number-ticker	96	93.0
+@corsair-ui	cta	block	Call to Action	A closing band with a title, a description and one or two actions.	@corsair-ui/utils,@corsair-ui/button	96	93.0
+@corsair-ui	pricing	block	Pricing	A pricing section with plan cards, a featured plan and an optional monthly or yearly billing switch.	lucide-react,@corsair-ui/utils,@corsair-ui/badge,@corsair-ui/button,@corsair-ui/card,@corsair-ui/to…	96	93.0
+@corsair-ui	faq	block	FAQ	A frequently asked questions section with a header and the answers in an accordion, split or stacked.	@corsair-ui/utils,@corsair-ui/accordion	96	93.0
+@corsair-ui	testimonials	block	Testimonials	A section of customer quotes with names, roles and avatars, in a masonry or grid layout.	@corsair-ui/utils,@corsair-ui/avatar,@corsair-ui/card	96	93.0
+@corsair-ui	contact-form	block	Contact Form	A contact section with a header, contact details and a validated message form that reports pending, success and error states.	lucide-react,@corsair-ui/utils,@corsair-ui/button,@corsair-ui/card,@corsair-ui/field,@corsair-ui/in…	96	93.0
+@corsair-ui	newsletter	block	Newsletter	A compact sign-up band with an inline email form that reports pending, success and error states.	@corsair-ui/utils,@corsair-ui/button,@corsair-ui/input	96	93.0
+@corsair-ui	site-footer	block	Site Footer	A page footer with a brand, link columns in a navigation landmark, a copyright line and optional social icon links.	@corsair-ui/utils,@corsair-ui/button,@corsair-ui/separator	96	93.0
+@corsair-ui	login-form	block	Login Form	A centred sign-in card with email and password fields, a remember-me checkbox, optional sign-in providers and pending, success and error st…	@corsair-ui/utils,@corsair-ui/button,@corsair-ui/card,@corsair-ui/checkbox,@corsair-ui/field,@corsa…	96	93.0
+@corsair-ui	signup-form	block	Signup Form	A centred sign-up card with name, email and password fields, a required terms checkbox, optional sign-up providers and pending, success and…	@corsair-ui/utils,@corsair-ui/button,@corsair-ui/card,@corsair-ui/checkbox,@corsair-ui/field,@corsa…	96	93.0
+@corsair-ui	not-found	block	Not Found	A 404 page section with a large decorative error code, a page heading, a description, an optional search slot and actions.	@corsair-ui/utils,@corsair-ui/button	96	93.0
+@corsair-ui	dashboard	block	Dashboard	An application page with a collapsible sidebar, a header, stat cards, a line chart and a recent-activity table.	lucide-react,@corsair-ui/utils,@corsair-ui/avatar,@corsair-ui/badge,@corsair-ui/button,@corsair-ui/…	96	93.0
+@corsair-ui	settings	block	Settings	An account settings page with tabs for a profile form, a password change and delete-account dialog, and notification switches.	@corsair-ui/utils,@corsair-ui/use-media-query,@corsair-ui/alert-dialog,@corsair-ui/avatar,@corsair-…	96	93.0
 @kokonutui	ai-prompt	component	AI Input Selector	An AI chat input with a model menu, a separate Effort control, file chips you can drop or paste, a / command menu, and Stop while replying.	lucide-react,motion,@base-ui/react,textarea	96	93.0
 @kokonutui	command-button	component	Command Button	A button with its shortcut drawn as keycaps that sink as you press the real keys.		96	93.0
 @kokonutui	card-flip	component	Flick Card	A 3D flip card you spin with a drag or a flick, with thickness, light and a floor shadow that follow the angle.		96	93.0

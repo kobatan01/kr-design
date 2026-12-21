@@ -136,6 +136,7 @@ ns	icons	description
 @payload-components	8	MIT registry of typed Payload CMS blocks for Payload v3 + Next.js. Each block installs as reviewable source; the companion CLI also wires collection config, Re…
 @designali	5	Where thoughtful design meets production-ready code. I design and build digital experiences that look great, feel intuitive, and work beautifully.
 @reui	34	Free shadcn/ui components and copy-paste examples, plus custom ReUI primitives, forever.
+@corsair-ui	1	Copy-and-own React components for Tailwind CSS 3 and 4: forms, overlays, site chrome, motion, animated text and backgrounds.
 @ncdai	7	Pixel-perfect, uniquely crafted.
 @quill	1	An editorial design system for digital products — warm neutral grounds, ink-toned type, five themes and four accents, 51 blocks, WCAG 2.1 AA, and agent-ready d…
 @uiarc	2	React components and blocks with motion built in. Source you own, with Markdown docs and llms.txt so AI tools install them correctly.
